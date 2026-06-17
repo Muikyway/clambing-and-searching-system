@@ -1,0 +1,37 @@
+# 信息检索系统依赖包
+
+# 基础依赖
+numpy>=1.21.6
+scipy>=1.7.3
+scikit-learn>=1.0.2
+
+# 中文分词
+jieba>=0.42.1
+
+# Web框架
+Flask>=2.1.2
+
+# 数据处理
+pandas>=1.4.2
+matplotlib>=3.5.2
+
+# 网络请求和解析
+requests>=2.28.1
+beautifulsoup4>=4.11.1
+lxml>=4.9.1
+
+# 全文搜索
+Whoosh>=2.7.4
+
+# 数据库
+SQLAlchemy>=1.4.36
+
+# 其他工具
+colorama>=0.4.5  # 终端颜色输出
+
+# Dense Retrieval（基于 BGE 中文嵌入的语义检索）
+sentence-transformers>=2.2
+torch>=2.0  # CPU 版即可，自动随 sentence-transformers 安装
+
+# (可选) 爬虫配图下载时做图像合法性验证 - 未装时会自动跳过验证
+# Pillow>=9.0

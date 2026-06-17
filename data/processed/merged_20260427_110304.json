@@ -1,0 +1,212 @@
+[
+  {
+    "title": "Dynamic Information Retrieval: Theoretical Framework and Application",
+    "content": "Theoretical frameworks like the Probability Ranking Principle and its more recent Interactive Information Retrieval variant have guided the development of ranking and retrieval algorithms for decades, yet they are not capable of helping us model problems in Dynamic Information Retrieval which exhibit the following three properties; an observable user signal, retrieval over multiple stages and an overall search intent. In this paper a new theoretical framework for retrieval in these scenarios is proposed. We derive a general dynamic utility function for optimizing over these types of tasks, that takes into account the utility of each stage and the probability of observing user feedback. We apply our framework to experiments over TREC data in the dynamic multi page search scenario as a practical demonstration of its effectiveness and to frame the discussion of its use, its limitations and to compare it against the existing frameworks.",
+    "url": "http://arxiv.org/abs/1601.04605v1",
+    "author": "Marc Sloan, Jun Wang",
+    "publish_time": "2016-01-18T17:01:34Z",
+    "source": "arxiv",
+    "word_count": 946,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "Towards Proactive Information Retrieval in Noisy Text with Wikipedia Concepts",
+    "content": "Extracting useful information from the user history to clearly understand informational needs is a crucial feature of a proactive information retrieval system. Regarding understanding information and relevance, Wikipedia can provide the background knowledge that an intelligent system needs. This work explores how exploiting the context of a query using Wikipedia concepts can improve proactive information retrieval on noisy text. We formulate two models that use entity linking to associate Wikipedia topics with the relevance model. Our experiments around a podcast segment retrieval task demonstrate that there is a clear signal of relevance in Wikipedia concepts while a ranking model can improve precision by incorporating them. We also find Wikifying the background context of a query can help disambiguate the meaning of the query, further helping proactive information retrieval.",
+    "url": "http://arxiv.org/abs/2210.09877v1",
+    "author": "Tabish Ahmed, Sahan Bulathwela",
+    "publish_time": "2022-10-18T14:12:06Z",
+    "source": "arxiv",
+    "word_count": 889,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "Editorial for the Bibliometric-enhanced Information Retrieval Workshop at ECIR 2014",
+    "content": "This first \"Bibliometric-enhanced Information Retrieval\" (BIR 2014) workshop aims to engage with the IR community about possible links to bibliometrics and scholarly communication. Bibliometric techniques are not yet widely used to enhance retrieval processes in digital libraries, although they offer value-added effects for users. In this workshop we will explore how statistical modelling of scholarship, such as Bradfordizing or network analysis of co-authorship network, can improve retrieval services for specific communities, as well as for large, cross-domain collections. This workshop aims to raise awareness of the missing link between information retrieval (IR) and bibliometrics / scientometrics and to create a common ground for the incorporation of bibliometric-enhanced services into retrieval at the digital library interface. Our interests include information retrieval, information seeking, science modelling, network analysis, and digital libraries. The goal is to apply insights from bibliometrics, scientometrics, and informetrics to concrete practical problems of information retrieval and browsing.",
+    "url": "http://arxiv.org/abs/1404.7099v1",
+    "author": "Philipp Mayr, Philipp Schaer, Andrea Scharnhorst, Peter Mutschke",
+    "publish_time": "2014-04-28T19:17:49Z",
+    "source": "arxiv",
+    "word_count": 1122,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "Bibliometric-enhanced Information Retrieval: 2nd International BIR Workshop",
+    "content": "This workshop brings together experts of communities which often have been perceived as different once: bibliometrics / scientometrics / informetrics on the one side and information retrieval on the other. Our motivation as organizers of the workshop started from the observation that main discourses in both fields are different, that communities are only partly overlapping and from the belief that a knowledge transfer would be profitable for both sides. Bibliometric techniques are not yet widely used to enhance retrieval processes in digital libraries, although they offer value-added effects for users. On the other side, more and more information professionals, working in libraries and archives are confronted with applying bibliometric techniques in their services. This way knowledge exchange becomes more urgent. The first workshop set the research agenda, by introducing in each other methods, reporting about current research problems and brainstorming about common interests. This follow-up workshop continues the overall communication, but also puts one problem into the focus. In particular, we will explore how statistical modelling of scholarship can improve retrieval services for specific communities, as well as for large, cross-domain collections like Mendeley or ResearchGate. This second BIR workshop continues to raise awareness of the missing link between Information Retrieval (IR) and bibliometrics and contributes to create a common ground for the incorporation of bibliometric-enhanced services into retrieval at the scholarly search engine interface.",
+    "url": "http://arxiv.org/abs/1501.02646v1",
+    "author": "Philipp Mayr, Ingo Frommholz, Andrea Scharnhorst, Peter Mutschke",
+    "publish_time": "2015-01-12T13:59:13Z",
+    "source": "arxiv",
+    "word_count": 1582,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "Explainable Information Retrieval in the Audit Domain",
+    "content": "Conversational agents such as Microsoft Copilot and Google Gemini assist users with complex search tasks but often generate misleading or fabricated references. This undermines trust, particularly in high-stakes domains such as medicine and finance. Explainable information retrieval (XIR) aims to address this by making search results more transparent and interpretable. While most XIR research is domain-agnostic, this paper focuses on auditing -- a critical yet underexplored area. We argue that XIR systems can support auditors in completing their complex task. We outline key challenges and future research directions to advance XIR in this domain.",
+    "url": "http://arxiv.org/abs/2507.03479v1",
+    "author": "Alexander Frummet, Emanuel Slany, Jonas Amling, Moritz Lang, Stephan Scheele",
+    "publish_time": "2025-07-04T11:07:20Z",
+    "source": "arxiv",
+    "word_count": 653,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "Evaluating Information Retrieval Systems for Kids",
+    "content": "Evaluation of information retrieval systems (IRS) is a prominent topic among information retrieval researchers--mainly directed at a general population. Children require unique IRS and by extension different ways to evaluate these systems, but as a large population that use IRS have largely been ignored on the evaluation front. In this position paper, we explore many perspectives that must be considered when evaluating IRS; we specially discuss problems faced by researchers who work with children IRS, including lack of evaluation frameworks, limitations of data, and lack of user judgment understanding.",
+    "url": "http://arxiv.org/abs/2005.12992v1",
+    "author": "Ashlee Milton, Maria Soledad Pera",
+    "publish_time": "2020-05-21T18:10:21Z",
+    "source": "arxiv",
+    "word_count": 609,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "Accessibility in Information Retrieval",
+    "content": "This paper introduces the concept of accessibility from the field of transportation planning and adopts it within the context of Information Retrieval (IR). An analogy is drawn between the fields, which motivates the development of document accessibility measures for IR systems. Considering the accessibility of documents within a collection given an IR System provides a different perspective on the analysis and evaluation of such systems which could be used to inform the design, tuning and management of current and future IR systems.",
+    "url": "http://arxiv.org/abs/2404.08628v1",
+    "author": "Leif Azzopardi, Vishwa Vinay",
+    "publish_time": "2024-04-12T17:46:13Z",
+    "source": "arxiv",
+    "word_count": 539,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "DESIRE-ME: Domain-Enhanced Supervised Information REtrieval using Mixture-of-Experts",
+    "content": "Open-domain question answering requires retrieval systems able to cope with the diverse and varied nature of questions, providing accurate answers across a broad spectrum of query types and topics. To deal with such topic heterogeneity through a unique model, we propose DESIRE-ME, a neural information retrieval model that leverages the Mixture-of-Experts framework to combine multiple specialized neural models. We rely on Wikipedia data to train an effective neural gating mechanism that classifies the incoming query and that weighs the predictions of the different domain-specific experts correspondingly. This allows DESIRE-ME to specialize adaptively in multiple domains. Through extensive experiments on publicly available datasets, we show that our proposal can effectively generalize domain-enhanced neural models. DESIRE-ME excels in handling open-domain questions adaptively, boosting by up to 12% in NDCG@10 and 22% in P@1, the underlying state-of-the-art dense retrieval model.",
+    "url": "http://arxiv.org/abs/2403.13468v1",
+    "author": "Pranav Kasela, Gabriella Pasi, Raffaele Perego, Nicola Tonellotto",
+    "publish_time": "2024-03-20T10:18:05Z",
+    "source": "arxiv",
+    "word_count": 991,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "Generative AI for Software Metadata: Overview of the Information Retrieval in Software Engineering Track at FIRE 2023",
+    "content": "The Information Retrieval in Software Engineering (IRSE) track aims to develop solutions for automated evaluation of code comments in a machine learning framework based on human and large language model generated labels. In this track, there is a binary classification task to classify comments as useful and not useful. The dataset consists of 9048 code comments and surrounding code snippet pairs extracted from open source github C based projects and an additional dataset generated individually by teams using large language models. Overall 56 experiments have been submitted by 17 teams from various universities and software companies. The submissions have been evaluated quantitatively using the F1-Score and qualitatively based on the type of features developed, the supervised learning model used and their corresponding hyper-parameters. The labels generated from large language models increase the bias in the prediction model but lead to less over-fitted results.",
+    "url": "http://arxiv.org/abs/2311.03374v1",
+    "author": "Srijoni Majumdar, Soumen Paul, Debjyoti Paul, Ayan Bandyopadhyay, Samiran Chattopadhyay, Partha Pratim Das, Paul D Clough, Prasenjit Majumder",
+    "publish_time": "2023-10-27T14:13:23Z",
+    "source": "arxiv",
+    "word_count": 975,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "LSTM-Based Predictions for Proactive Information Retrieval",
+    "content": "We describe a method for proactive information retrieval targeted at retrieving relevant information during a writing task. In our method, the current task and the needs of the user are estimated, and the potential next steps are unobtrusively predicted based on the user's past actions. We focus on the task of writing, in which the user is coalescing previously collected information into a text. Our proactive system automatically recommends the user relevant background information. The proposed system incorporates text input prediction using a long short-term memory (LSTM) network. We present simulations, which show that the system is able to reach higher precision values in an exploratory search setting compared to both a baseline and a comparison system.",
+    "url": "http://arxiv.org/abs/1606.06137v1",
+    "author": "Petri Luukkonen, Markus Koskela, Patrik Floréen",
+    "publish_time": "2016-06-20T14:26:33Z",
+    "source": "arxiv",
+    "word_count": 766,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "Satisfactory Medical Consultation based on Terminology-Enhanced Information Retrieval and Emotional In-Context Learning",
+    "content": "Recent advancements in Large Language Models (LLMs) have marked significant progress in understanding and responding to medical inquiries. However, their performance still falls short of the standards set by professional consultations. This paper introduces a novel framework for medical consultation, comprising two main modules: Terminology-Enhanced Information Retrieval (TEIR) and Emotional In-Context Learning (EICL). TEIR ensures implicit reasoning through the utilization of inductive knowledge and key terminology retrieval, overcoming the limitations of restricted domain knowledge in public databases. Additionally, this module features capabilities for processing long context. The EICL module aids in generating sentences with high attribute relevance by memorizing semantic and attribute information from unlabelled corpora and applying controlled retrieval for the required information. Furthermore, a dataset comprising 803,564 consultation records was compiled in China, significantly enhancing the model's capability for complex dialogues and proactive inquiry initiation. Comprehensive experiments demonstrate the proposed method's effectiveness in extending the context window length of existing LLMs. The experimental outcomes and extensive data validate the framework's superiority over five baseline models in terms of BLEU and ROUGE performance metrics, with substantial leads in certain capabilities. Notably, ablation studies confirm the significance of the TEIR and EICL components. In addition, our new framework has the potential to significantly improve patient satisfaction in real clinical consulting situations.",
+    "url": "http://arxiv.org/abs/2503.17876v1",
+    "author": "Kaiwen Zuo, Jing Tang, Hanbing Qin, Binli Luo, Ligang He, Shiyan Tang",
+    "publish_time": "2025-03-22T23:01:07Z",
+    "source": "arxiv",
+    "word_count": 1643,
+    "crawl_time": "2026-04-27 11:00:15"
+  },
+  {
+    "title": "A Short Note on Proximity-based Scoring of Documents with Multiple Fields",
+    "content": "The BM25 ranking function is one of the most well known query relevance document scoring functions and many variations of it are proposed. The BM25F function is one of its adaptations designed for modeling documents with multiple fields. The Expanded Span method extends a BM25-like function by taking into considerations of the proximity between term occurrences. In this note, we combine these two variations into one scoring method in view of proximity-based scoring of documents with multiple fields.",
+    "url": "http://arxiv.org/abs/1709.03260v1",
+    "author": "Tomohiro Manabe, Sumio Fujita",
+    "publish_time": "2017-09-11T06:25:46Z",
+    "source": "arxiv",
+    "word_count": 504,
+    "crawl_time": "2026-04-27 11:00:21"
+  },
+  {
+    "title": "Leveraging Translation For Optimal Recall: Tailoring LLM Personalization With User Profiles",
+    "content": "This paper explores a novel technique for improving recall in cross-language information retrieval (CLIR) systems using iterative query refinement grounded in the user's lexical-semantic space. The proposed methodology combines multi-level translation, semantic embedding-based expansion, and user profile-centered augmentation to address the challenge of matching variance between user queries and relevant documents. Through an initial BM25 retrieval, translation into intermediate languages, embedding lookup of similar terms, and iterative re-ranking, the technique aims to expand the scope of potentially relevant results personalized to the individual user. Comparative experiments on news and Twitter datasets demonstrate superior performance over baseline BM25 ranking for the proposed approach across ROUGE metrics. The translation methodology also showed maintained semantic accuracy through the multi-step process. This personalized CLIR framework paves the path for improved context-aware retrieval attentive to the nuances of user language.",
+    "url": "http://arxiv.org/abs/2402.13500v1",
+    "author": "Karthik Ravichandran, Sarmistha Sarna Gomasta",
+    "publish_time": "2024-02-21T03:25:14Z",
+    "source": "arxiv",
+    "word_count": 1053,
+    "crawl_time": "2026-04-27 11:00:21"
+  },
+  {
+    "title": "Boosting Search Engines with Interactive Agents",
+    "content": "This paper presents first successful steps in designing search agents that learn meta-strategies for iterative query refinement in information-seeking tasks. Our approach uses machine reading to guide the selection of refinement terms from aggregated search results. Agents are then empowered with simple but effective search operators to exert fine-grained and transparent control over queries and search results. We develop a novel way of generating synthetic search sessions, which leverages the power of transformer-based language models through (self-)supervised learning. We also present a reinforcement learning agent with dynamically constrained actions that learns interactive search strategies from scratch. Our search agents obtain retrieval and answer quality performance comparable to recent neural methods, using only a traditional term-based BM25 ranking function and interpretable discrete reranking and filtering actions.",
+    "url": "http://arxiv.org/abs/2109.00527v3",
+    "author": "Leonard Adolphs, Benjamin Boerschinger, Christian Buck, Michelle Chen Huebscher, Massimiliano Ciaramita, Lasse Espeholt, Thomas Hofmann, Yannic Kilcher, Sascha Rothe, Pier Giuseppe Sessa, Lierni Sestorain Saralegui",
+    "publish_time": "2021-09-01T13:11:57Z",
+    "source": "arxiv",
+    "word_count": 938,
+    "crawl_time": "2026-04-27 11:00:21"
+  },
+  {
+    "title": "Evaluating Research Dataset Recommendations in a Living Lab",
+    "content": "The search for research datasets is as important as laborious. Due to the importance of the choice of research data in further research, this decision must be made carefully. Additionally, because of the growing amounts of data in almost all areas, research data is already a central artifact in empirical sciences. Consequentially, research dataset recommendations can beneficially supplement scientific publication searches. We formulated the recommendation task as a retrieval problem by focussing on broad similarities between research datasets and scientific publications. In a multistage approach, initial recommendations were retrieved by the BM25 ranking function and dynamic queries. Subsequently, the initial ranking was re-ranked utilizing click feedback and document embeddings. The proposed system was evaluated live on real user interaction data using the STELLA infrastructure in the LiLAS Lab at CLEF 2021. Our experimental system could efficiently be fine-tuned before the live evaluation by pre-testing the system with a pseudo test collection based on prior user interaction data from the live system. The results indicate that the experimental system outperforms the other participating systems.",
+    "url": "http://arxiv.org/abs/2209.14843v2",
+    "author": "Jüri Keller, Leon Paul Mondrian Munz",
+    "publish_time": "2022-09-29T15:00:13Z",
+    "source": "arxiv",
+    "word_count": 1215,
+    "crawl_time": "2026-04-27 11:00:21"
+  },
+  {
+    "title": "How Different are Pre-trained Transformers for Text Ranking?",
+    "content": "In recent years, large pre-trained transformers have led to substantial gains in performance over traditional retrieval models and feedback approaches. However, these results are primarily based on the MS Marco/TREC Deep Learning Track setup, with its very particular setup, and our understanding of why and how these models work better is fragmented at best. We analyze effective BERT-based cross-encoders versus traditional BM25 ranking for the passage retrieval task where the largest gains have been observed, and investigate two main questions. On the one hand, what is similar? To what extent does the neural ranker already encompass the capacity of traditional rankers? Is the gain in performance due to a better ranking of the same documents (prioritizing precision)? On the other hand, what is different? Can it retrieve effectively documents missed by traditional systems (prioritizing recall)? We discover substantial differences in the notion of relevance identifying strengths and weaknesses of BERT that may inspire research for future improvement. Our results contribute to our understanding of (black-box) neural rankers relative to (well-understood) traditional rankers, help understand the particular experimental setting of MS-Marco-based test collections.",
+    "url": "http://arxiv.org/abs/2204.07233v1",
+    "author": "David Rau, Jaap Kamps",
+    "publish_time": "2022-04-05T10:48:52Z",
+    "source": "arxiv",
+    "word_count": 1275,
+    "crawl_time": "2026-04-27 11:00:21"
+  },
+  {
+    "title": "Bridging the Gap: Incorporating a Semantic Similarity Measure for Effectively Mapping PubMed Queries to Documents",
+    "content": "The main approach of traditional information retrieval (IR) is to examine how many words from a query appear in a document. A drawback of this approach, however, is that it may fail to detect relevant documents where no or only few words from a query are found. The semantic analysis methods such as LSA (latent semantic analysis) and LDA (latent Dirichlet allocation) have been proposed to address the issue, but their performance is not superior compared to common IR approaches. Here we present a query-document similarity measure motivated by the Word Mover's Distance. Unlike other similarity measures, the proposed method relies on neural word embeddings to compute the distance between words. This process helps identify related words when no direct matches are found between a query and a document. Our method is efficient and straightforward to implement. The experimental results on TREC Genomics data show that our approach outperforms the BM25 ranking function by an average of 12% in mean average precision. Furthermore, for a real-world dataset collected from the PubMed search logs, we combine the semantic measure with BM25 using a learning to rank method, which leads to improved ranking scores by up to 25%. This experiment demonstrates that the proposed approach and BM25 nicely complement each other and together produce superior performance.",
+    "url": "http://arxiv.org/abs/1608.01972v2",
+    "author": "Sun Kim, Nicolas Fiorini, W. John Wilbur, Zhiyong Lu",
+    "publish_time": "2016-08-05T18:53:42Z",
+    "source": "arxiv",
+    "word_count": 1362,
+    "crawl_time": "2026-04-27 11:00:21"
+  },
+  {
+    "title": "Efficient course recommendations with T5-based ranking and summarization",
+    "content": "In this paper, we implement and evaluate a two-stage retrieval pipeline for a course recommender system that ranks courses for skill-occupation pairs. The in-production recommender system BrightFit provides course recommendations from multiple sources. Some of the course descriptions are long and noisy, while retrieval and ranking in an online system have to be highly efficient. We developed a two-step retrieval pipeline with RankT5 finetuned on MSMARCO as re-ranker. We compare two summarizers for course descriptions: a LongT5 model that we finetuned for the task, and a generative LLM (Vicuna) with in-context learning. We experiment with quantization to reduce the size of the ranking model and increase inference speed. We evaluate our rankers on two newly labelled datasets, with an A/B test, and with a user questionnaire. On the two labelled datasets, our proposed two-stage ranking with automatic summarization achieves a substantial improvement over the in-production (BM25) ranker: nDCG@10 scores improve from 0.482 to 0.684 and from 0.447 to 0.844 on the two datasets. We also achieve a 40% speed-up by using a quantized version of RankT5. The improved quality of the ranking was confirmed by the questionnaire completed by 29 respondents, but not by the A/B test. In the A/B test, a higher clickthrough rate was observed for the BM25-ranking than for the proposed two-stage retrieval. We conclude that T5-based re-ranking and summarization for online course recommendation can obtain much better effectiveness than single-step lexical retrieval, and that quantization has a large effect on RankT5. In the online evaluation, however, other factors than relevance play a role (such as speed and interpretability of the retrieval results), as well as individual preferences.",
+    "url": "http://arxiv.org/abs/2406.19018v1",
+    "author": "Thijmen Bijl, Niels van Weeren, Suzan Verberne",
+    "publish_time": "2024-06-27T09:07:32Z",
+    "source": "arxiv",
+    "word_count": 1788,
+    "crawl_time": "2026-04-27 11:00:21"
+  },
+  {
+    "title": "人民网法律顾问团队",
+    "content": "展曙光，北京市鑫诺律师事务所律师、注册企业法律顾问。展律师曾在国有大型企业担任法律顾问多年，具有内部法律顾问和专职律师的丰富工作经验。\n1993年，首届全国十佳律师岳成创办了以自己名字命名的北京岳成律师事务所，是以法律顾问为主营业务的大型专业化律师事务所。目前，岳成所在上海、广州、深圳、杭州、南京、西安、成都、重庆、哈尔滨、大庆、三亚设有分所，在美国纽约设有代表处。\n岳成所现有执业律师160余名，汇集了国内外知名法学院校培养的专业人才。律师实行专业化分工，设有公司业务部、资本市场、金融与保险部、矿产、能源与环保部、国际业务部、房地产与建设工程部、政府事务部、文化传媒部、知识产权部、劳动人事部、医疗与损害赔偿部、民事业务部、刑事业务部等12个业务部门，涵盖了法律服务的各个领域。岳成所实行公司化管理，全所服务。多年来累计办案21000余件，修改合同92600余份，接待各类咨询314700余次，出版法律专著15部。\n建所二十多年来，岳成所始终坚持法律顾问服务工作，法律顾问是岳成所的主营业务，是岳成所的核心竞争力。岳成所现为中国农工民主党、国家文物局、中国外文局、光明日报社、求是杂志社等520余家政府机关、企事业单位、社会团体、新闻媒体等单位担任常年法律顾问，而且迅速增加。岳成所有信心、有能力，在最短时间内实现为千家企业担任常年法律顾问，打造中国法律顾问第一品牌！\n北京市嘉源律师事务所（以下简称“嘉源”）为国内知名的主要致力于资本市场和金融领域的专业化律师事务所。总部设于北京，在上海、深圳、香港、西安设有分支机构。\n嘉源在中国境内融资与投资、兼并与收购、银行与金融，以及中国企业海外投融资、海外并购等围绕资本市场和金融领域的法律服务中处于领先地位，嘉源已经为上千家不同性质的企业（其中包括十余家世界五百强企业和数十家中国五百强企业）的股票发行及上市、资产重组和并购等项目担任法律顾问，其中部分项目在资本市场具有深远影响及创新意义。\n针对不同的业务需要，嘉源内部设有融资部、并购部、国际业务部、金融部等若干管理部门。目前，嘉源共有执业律师及其他专业人员一百余名，所有律师均毕业于国内外著名法律院校，绝大多数律师获得了硕士以上学位。嘉源律师还具有MBA、财务、税务、金融、物理、机械、能源、知识产权多学科背景，能够精准理解客户需求，为客户设计最佳方案，以协助客户实现其商业目的。\n嘉源凭借勤勉、稳健的服务精神和优质、精良的服务质量，以综合素质较高、整体业务能力较强以及以善于完成高难度项目、解决疑难问题而著称业界，获得了客户的高度认可。\n欲了解嘉源的更多信息请致电010-66413377。",
+    "url": "http://www.people.com.cn/n1/2019/0308/c420117-30965009.html",
+    "author": "",
+    "publish_time": "",
+    "source": "people.com.cn",
+    "word_count": 1100,
+    "crawl_time": "2026-04-27 11:01:34"
+  },
+  {
+    "title": "人民网法律顾问团队",
+    "content": "展曙光，北京市鑫诺律师事务所律师、注册企业法律顾问。展律师曾在国有大型企业担任法律顾问多年，具有内部法律顾问和专职律师的丰富工作经验。\n1993年，首届全国十佳律师岳成创办了以自己名字命名的北京岳成律师事务所，是以法律顾问为主营业务的大型专业化律师事务所。目前，岳成所在上海、广州、深圳、杭州、南京、西安、成都、重庆、哈尔滨、大庆、三亚设有分所，在美国纽约设有代表处。\n岳成所现有执业律师160余名，汇集了国内外知名法学院校培养的专业人才。律师实行专业化分工，设有公司业务部、资本市场、金融与保险部、矿产、能源与环保部、国际业务部、房地产与建设工程部、政府事务部、文化传媒部、知识产权部、劳动人事部、医疗与损害赔偿部、民事业务部、刑事业务部等12个业务部门，涵盖了法律服务的各个领域。岳成所实行公司化管理，全所服务。多年来累计办案21000余件，修改合同92600余份，接待各类咨询314700余次，出版法律专著15部。\n建所二十多年来，岳成所始终坚持法律顾问服务工作，法律顾问是岳成所的主营业务，是岳成所的核心竞争力。岳成所现为中国农工民主党、国家文物局、中国外文局、光明日报社、求是杂志社等520余家政府机关、企事业单位、社会团体、新闻媒体等单位担任常年法律顾问，而且迅速增加。岳成所有信心、有能力，在最短时间内实现为千家企业担任常年法律顾问，打造中国法律顾问第一品牌！\n北京市嘉源律师事务所（以下简称“嘉源”）为国内知名的主要致力于资本市场和金融领域的专业化律师事务所。总部设于北京，在上海、深圳、香港、西安设有分支机构。\n嘉源在中国境内融资与投资、兼并与收购、银行与金融，以及中国企业海外投融资、海外并购等围绕资本市场和金融领域的法律服务中处于领先地位，嘉源已经为上千家不同性质的企业（其中包括十余家世界五百强企业和数十家中国五百强企业）的股票发行及上市、资产重组和并购等项目担任法律顾问，其中部分项目在资本市场具有深远影响及创新意义。\n针对不同的业务需要，嘉源内部设有融资部、并购部、国际业务部、金融部等若干管理部门。目前，嘉源共有执业律师及其他专业人员一百余名，所有律师均毕业于国内外著名法律院校，绝大多数律师获得了硕士以上学位。嘉源律师还具有MBA、财务、税务、金融、物理、机械、能源、知识产权多学科背景，能够精准理解客户需求，为客户设计最佳方案，以协助客户实现其商业目的。\n嘉源凭借勤勉、稳健的服务精神和优质、精良的服务质量，以综合素质较高、整体业务能力较强以及以善于完成高难度项目、解决疑难问题而著称业界，获得了客户的高度认可。\n欲了解嘉源的更多信息请致电010-66413377。",
+    "url": "http://www.people.com.cn/n1/2019/0308/c420117-30965009.html",
+    "author": "",
+    "publish_time": "",
+    "source": "people.com.cn",
+    "word_count": 1100,
+    "crawl_time": "2026-04-27 11:01:38"
+  },
+  {
+    "title": "第六个“中国航天日”即将到来：火星车命…",
+    "content": "人民网北京4月20日电 （赵竹青）据国家航天局消息，今年“中国航天日”主场活动将于4月24日在江苏省南京市举办。当日，我国首个火星车名称将正式公布。月球样品实物及嫦娥五号返回舱、降落伞等实物将首次在京外展出。\n一大批航天展馆、航天设施、实验室、车间等将集中向社会公众和大中小学生开放；一批院士专家走进大中小学校园，为青少年进行科普宣讲……据介绍，今年航天日期间，国家各有关部委、各地方国防科技工业管理部门、航天企事业单位以及有关高校、社团，围绕“扬帆起航 逐梦九天”主题，将举办科学讲堂、航天展览等约300项活动。\n主场活动开幕式将于4月24日上午举行。开幕式上，国家航天局将发布我国首个火星车名称、公布2021年“中国航天公益形象大使”；中国航天基金会将颁发“钱学森最高成就奖”“航天创新团队奖”等奖项，奖励对中国航天事业做出突出贡献的有功人员。4月27日至5月5日期间，南京市将举办中国航天科普宣传周暨“航天放飞中国梦”科普活动，重大航天工程航天器模型、实物展品将展出，特别是月球样品实物及嫦娥五号返回舱、降落伞等实物首次在京外展出。同时，以“新起点 新征程 新愿景”为主题的2021年中国航天大会也将于4月23至26日在南京召开。\n据了解，目前，我国首辆火星车全球征名活动已完成初次评审，遴选出弘毅、麒麟、哪吒、赤兔、祝融、求索、风火轮、追梦、天行、星火共10个名称作为命名范围，在网络投票中，祝融、弘毅、赤兔等命名较受欢迎。\n自2016年，我国将新中国第一颗人造地球卫星“东方红一号”成功发射的4月24日设立为“中国航天日”以来，已先后在北京、西安、哈尔滨、长沙、福州连续举办了五届主场活动。\n(责编：赵竹青、章斐然)\n分享让更多人看到",
+    "url": "http://finance.people.com.cn/n1/2021/0420/c1004-32082621.html",
+    "author": "",
+    "publish_time": "",
+    "source": "people.com.cn",
+    "word_count": 722,
+    "crawl_time": "2026-04-27 11:01:41"
+  }
+]

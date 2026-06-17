@@ -1,0 +1,195 @@
+{% extends "base.html" %}
+
+{% block title %}评价报告 - 检索准确率统计{% endblock %}
+
+{% block head %}
+<style>
+    .metric-highlight {
+        font-size: 2.5rem;
+        font-weight: 700;
+        line-height: 1.2;
+    }
+    .model-card {
+        border-top: 4px solid #0d6efd;
+    }
+    .model-card.bm25 {
+        border-top-color: #198754;
+    }
+    .model-card.index {
+        border-top-color: #0dcaf0;
+    }
+    .rank-badge {
+        display: inline-block;
+        width: 28px;
+        height: 28px;
+        line-height: 28px;
+        text-align: center;
+        border-radius: 50%;
+        color: white;
+        font-size: 0.8rem;
+        font-weight: bold;
+    }
+    .rank-1 { background: #ffc107; }
+    .rank-2 { background: #6c757d; }
+    .rank-3 { background: #cd7f32; }
+    .query-row:hover {
+        background-color: #f8f9fa;
+    }
+    .model-tab.active {
+        border-bottom: 3px solid #0d6efd;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2>
+                <i class="fas fa-chart-bar text-primary me-2"></i>检索准确率评价报告
+            </h2>
+            <div>
+                <a href="/evaluate" class="btn btn-primary me-2">
+                    <i class="fas fa-check-circle"></i> 继续评价
+                </a>
+                <button class="btn btn-outline-danger btn-sm" onclick="clearEvaluations()">
+                    <i class="fas fa-trash"></i> 清空评价数据
+                </button>
+            </div>
+        </div>
+
+        {% if report.total_queries == 0 %}
+            <div class="text-center py-5">
+                <i class="fas fa-clipboard-list fa-5x text-muted mb-4"></i>
+                <h3>暂无评价数据</h3>
+                <p class="text-muted">请先完成检索结果的人工评价后再查看报告</p>
+                <a href="/evaluate" class="btn btn-primary btn-lg mt-3">
+                    <i class="fas fa-check-circle"></i> 开始评价
+                </a>
+            </div>
+        {% else %}
+            <!-- 总览卡片 -->
+            <div class="row mb-4">
+                <div class="col-md-4">
+                    <div class="card text-white bg-primary h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-search fa-2x mb-2"></i>
+                            <div class="metric-highlight">{{ report.total_queries }}</div>
+                            <div>已完成评价的查询数</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-white bg-success h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-bullseye fa-2x mb-2"></i>
+                            <div class="metric-highlight">{{ "%.4f"|format(report.overall.MAP) }}</div>
+                            <div>全局 MAP</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-white bg-info h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-chart-line fa-2x mb-2"></i>
+                            <div class="metric-highlight">{{ "%.4f"|format(report.overall['Mean_P@5']) }}</div>
+                            <div>全局 Mean P@5</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 各模型详细指标 -->
+            <h5 class="section-header mb-3">各模型评价指标对比</h5>
+            <div class="row mb-4">
+                {% for model_key, model_data in report.models.items() %}
+                <div class="col-lg-4 mb-4">
+                    <div class="card model-card h-100 {{ model_key }}">
+                        <div class="card-header bg-white">
+                            <h5 class="mb-0">{{ model_data.name }}</h5>
+                            <small class="text-muted">{{ model_data.metrics.query_count }} 次查询</small>
+                        </div>
+                        <div class="card-body">
+                            <table class="table table-sm table-borderless mb-0">
+                                <tr>
+                                    <td class="text-muted">MAP</td>
+                                    <td class="text-end"><strong>{{ "%.4f"|format(model_data.metrics.MAP) }}</strong></td>
+                                </tr>
+                                <tr>
+                                    <td class="text-muted">Mean P@5</td>
+                                    <td class="text-end"><strong>{{ "%.4f"|format(model_data.metrics['Mean_P@5']) }}</strong></td>
+                                </tr>
+                                <tr>
+                                    <td class="text-muted">Mean P@10</td>
+                                    <td class="text-end"><strong>{{ "%.4f"|format(model_data.metrics['Mean_P@10']) }}</strong></td>
+                                </tr>
+                                <tr>
+                                    <td class="text-muted">Mean NDCG@10</td>
+                                    <td class="text-end"><strong>{{ "%.4f"|format(model_data.metrics['Mean_NDCG@10']) }}</strong></td>
+                                </tr>
+                                <tr>
+                                    <td class="text-muted">Mean Recall</td>
+                                    <td class="text-end"><strong>{{ "%.4f"|format(model_data.metrics.Mean_Recall) }}</strong></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <!-- 每次查询的详细结果 -->
+            <h5 class="section-header mb-3">查询明细</h5>
+            {% for model_key, model_data in report.models.items() %}
+                <h6 class="text-muted mb-2">{{ model_data.name }}</h6>
+                <div class="table-responsive mb-4">
+                    <table class="table table-hover table-sm">
+                        <thead class="table-light">
+                            <tr>
+                                <th>#</th>
+                                <th>查询词</th>
+                                <th>检出相关</th>
+                                <th>P@5</th>
+                                <th>P@10</th>
+                                <th>AP</th>
+                                <th>NDCG@10</th>
+                                <th>Recall</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for m in model_data.metrics.queries %}
+                            <tr class="query-row">
+                                <td>{{ loop.index }}</td>
+                                <td><strong>{{ m.query }}</strong></td>
+                                <td><span class="badge bg-secondary">{{ m.relevant_found }}</span></td>
+                                <td>{{ "%.4f"|format(m['P@5']) }}</td>
+                                <td>{{ "%.4f"|format(m['P@10']) }}</td>
+                                <td><strong>{{ "%.4f"|format(m.AP) }}</strong></td>
+                                <td>{{ "%.4f"|format(m['NDCG@10']) }}</td>
+                                <td>{{ "%.4f"|format(m.Recall) }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            {% endfor %}
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function clearEvaluations() {
+    if (!confirm('确定要清空所有评价数据吗？此操作不可恢复！')) return;
+
+    fetch('/api/evaluation/clear', { method: 'DELETE' })
+        .then(r => r.json())
+        .then(data => {
+            alert(data.message);
+            location.reload();
+        })
+        .catch(err => alert('操作失败: ' + err.message));
+}
+</script>
+{% endblock %}

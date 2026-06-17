@@ -1,0 +1,162 @@
+{% extends "base.html" %}
+
+{% block title %}{{ doc.title }} - 文档详情{% endblock %}
+
+{% block head %}
+<style>
+    .document-content {
+        line-height: 1.8;
+        font-size: 1.1em;
+    }
+    .document-content p {
+        margin-bottom: 1em;
+    }
+    .metadata-card {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8">
+        <!-- 文档标题 -->
+        <div class="mb-4">
+            <h1 class="display-5">{{ doc.title }}</h1>
+            <div class="text-muted">
+                <small>文档ID: {{ doc_id }}</small>
+            </div>
+        </div>
+
+        <!-- 文档内容 -->
+        <div class="card mb-4">
+            <div class="card-body document-content">
+                {% if doc.content %}
+                    {% set paragraphs = doc.content.split('\n') %}
+                    {% for paragraph in paragraphs %}
+                        {% if paragraph.strip() %}
+                            <p>{{ paragraph.strip() }}</p>
+                        {% endif %}
+                    {% endfor %}
+                {% else %}
+                    <p class="text-muted">暂无内容</p>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- 相关文档 -->
+        <div class="card">
+            <div class="card-header">
+                <h5 class="mb-0">
+                    <i class="fas fa-link"></i> 相关文档
+                </h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted">
+                    <small>相关文档功能开发中...</small>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <!-- 文档元数据 -->
+        <div class="card metadata-card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">
+                    <i class="fas fa-info-circle"></i> 文档信息
+                </h5>
+                <hr class="bg-light">
+                <dl class="mb-0">
+                    {% if doc.author %}
+                        <dt>作者</dt>
+                        <dd>{{ doc.author }}</dd>
+                    {% endif %}
+
+                    {% if doc.publish_time %}
+                        <dt>发布时间</dt>
+                        <dd>{{ doc.publish_time }}</dd>
+                    {% endif %}
+
+                    {% if doc.source %}
+                        <dt>来源</dt>
+                        <dd>
+                            <span class="badge bg-light text-dark">
+                                {{ doc.source }}
+                            </span>
+                        </dd>
+                    {% endif %}
+
+                    {% if doc.word_count %}
+                        <dt>字数</dt>
+                        <dd>{{ doc.word_count }} 字</dd>
+                    {% endif %}
+
+                    {% if doc.url %}
+                        <dt>原文链接</dt>
+                        <dd>
+                            <a href="{{ doc.url }}" target="_blank" class="text-white">
+                                <i class="fas fa-external-link-alt"></i> 查看原文
+                            </a>
+                        </dd>
+                    {% endif %}
+                </dl>
+            </div>
+        </div>
+
+        <!-- 操作按钮 -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <div class="d-grid gap-2">
+                    <a href="javascript:history.back()" class="btn btn-outline-secondary">
+                        <i class="fas fa-arrow-left"></i> 返回搜索结果
+                    </a>
+                    <button type="button" class="btn btn-outline-primary" onclick="window.print()">
+                        <i class="fas fa-print"></i> 打印文档
+                    </button>
+                    <button type="button" class="btn btn-outline-success" onclick="copyToClipboard()">
+                        <i class="fas fa-copy"></i> 复制链接
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 搜索建议 -->
+        <div class="card">
+            <div class="card-header">
+                <h6 class="mb-0">
+                    <i class="fas fa-lightbulb"></i> 搜索建议
+                </h6>
+            </div>
+            <div class="card-body">
+                <div class="list-group list-group-flush">
+                    <a href="{{ url_for('search') }}?q=信息检索" class="list-group-item list-group-item-action">
+                        信息检索
+                    </a>
+                    <a href="{{ url_for('search') }}?q=搜索引擎" class="list-group-item list-group-item-action">
+                        搜索引擎
+                    </a>
+                    <a href="{{ url_for('search') }}?q=机器学习" class="list-group-item list-group-item-action">
+                        机器学习
+                    </a>
+                    <a href="{{ url_for('search') }}?q=数据挖掘" class="list-group-item list-group-item-action">
+                        数据挖掘
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function copyToClipboard() {
+    const url = window.location.href;
+    navigator.clipboard.writeText(url).then(function() {
+        alert('链接已复制到剪贴板');
+    }, function() {
+        alert('复制失败，请手动复制链接');
+    });
+}
+</script>
+{% endblock %}

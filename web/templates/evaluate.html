@@ -1,0 +1,378 @@
+{% extends "base.html" %}
+
+{% block title %}人工评价 - 检索结果准确率评价{% endblock %}
+
+{% block head %}
+<style>
+    .result-item {
+        border-left: 4px solid #dee2e6;
+        transition: all 0.2s;
+    }
+    .result-item.relevant {
+        border-left-color: #198754;
+        background-color: #f0fff4;
+    }
+    .result-item.not-relevant {
+        border-left-color: #dc3545;
+        background-color: #fff5f5;
+    }
+    .result-item.neutral {
+        border-left-color: #dee2e6;
+    }
+    .relevance-btn {
+        min-width: 80px;
+    }
+    .metrics-card {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+    }
+    .metric-value {
+        font-size: 2rem;
+        font-weight: bold;
+    }
+    .metric-label {
+        font-size: 0.8rem;
+        opacity: 0.8;
+    }
+    .section-header {
+        border-bottom: 2px solid #0d6efd;
+        padding-bottom: 0.5rem;
+        margin-bottom: 1.5rem;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-12">
+        <h2 class="mb-4">
+            <i class="fas fa-check-circle text-primary me-2"></i>检索结果人工评价
+        </h2>
+        <p class="text-muted mb-4">
+            输入查询词，对检索结果逐条标注相关性（相关/不相关），提交后系统自动计算 P@K、AP、NDCG 等评价指标。
+        </p>
+
+        <!-- 搜索表单 -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <form id="evalSearchForm" class="row g-3">
+                    <div class="col-md-6">
+                        <div class="input-group input-group-lg">
+                            <input type="text"
+                                   class="form-control"
+                                   id="evalQuery"
+                                   placeholder="输入评价用查询词..."
+                                   required>
+                            <button class="btn btn-primary" type="submit">
+                                <i class="fas fa-search"></i> 检索并评价
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <select class="form-select form-select-lg" id="evalModel">
+                            <option value="vsm">向量空间模型 (VSM)</option>
+                            <option value="bm25">BM25 算法</option>
+                            <option value="index">倒排索引</option>
+                            <option value="dense">Dense (BGE 语义)</option>
+                            <option value="hybrid">Hybrid (BM25+Dense)</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="input-group input-group-lg">
+                            <input type="number" class="form-control" id="totalRelevant"
+                                   placeholder="已知相关文档总数(可选)" min="0">
+                            <span class="input-group-text" title="用于计算召回率，如不确定可留空">
+                                <i class="fas fa-question-circle"></i>
+                            </span>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- 加载提示 -->
+        <div id="evalLoading" class="text-center py-5" style="display: none;">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">搜索中...</span>
+            </div>
+            <p class="mt-3 text-muted">正在检索文档...</p>
+        </div>
+
+        <!-- 评价区域 -->
+        <div id="evalArea" style="display: none;">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5 class="section-header mb-0">
+                    检索结果 <span id="evalModelName" class="text-primary"></span>
+                    <small class="text-muted">(共 <span id="evalTotal"></span> 条)</small>
+                </h5>
+                <div>
+                    <button class="btn btn-outline-success btn-sm me-2" onclick="markAllRelevant()">
+                        <i class="fas fa-check-double"></i> 全部相关
+                    </button>
+                    <button class="btn btn-outline-danger btn-sm me-2" onclick="markAllNotRelevant()">
+                        <i class="fas fa-times-circle"></i> 全部不相关
+                    </button>
+                    <button class="btn btn-primary" onclick="submitEvaluation()">
+                        <i class="fas fa-save"></i> 提交评价
+                    </button>
+                </div>
+            </div>
+
+            <div id="evalResults"></div>
+        </div>
+
+        <!-- 评价结果显示 -->
+        <div id="metricsArea" style="display: none;">
+            <h5 class="section-header mt-4">评价指标</h5>
+            <div class="row" id="metricsCards"></div>
+            <div class="text-center mt-3">
+                <a href="/evaluation/report" class="btn btn-outline-primary">
+                    <i class="fas fa-chart-bar"></i> 查看完整评价报告
+                </a>
+                <button class="btn btn-outline-secondary ms-2" onclick="resetEvaluation()">
+                    <i class="fas fa-redo"></i> 评价下一个查询
+                </button>
+            </div>
+        </div>
+
+        <!-- 空状态提示 -->
+        <div id="evalEmpty" class="text-center py-5">
+            <i class="fas fa-clipboard-check fa-4x text-muted mb-3"></i>
+            <h4>开始评价检索结果</h4>
+            <p class="text-muted">
+                在上方输入查询词并选择检索模型，<br>
+                对返回的结果逐条标注是否相关
+            </p>
+            <div class="mt-3">
+                <a href="/evaluation/report" class="btn btn-outline-info btn-sm">
+                    <i class="fas fa-chart-bar"></i> 查看历史评价报告
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let currentResults = [];
+let currentJudgments = [];
+let currentQuery = '';
+let currentModel = '';
+
+document.getElementById('evalSearchForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    performEvalSearch();
+});
+
+function performEvalSearch() {
+    const query = document.getElementById('evalQuery').value.trim();
+    const model = document.getElementById('evalModel').value;
+
+    if (!query) return;
+
+    currentQuery = query;
+    currentModel = model;
+
+    document.getElementById('evalLoading').style.display = 'block';
+    document.getElementById('evalArea').style.display = 'none';
+    document.getElementById('evalEmpty').style.display = 'none';
+    document.getElementById('metricsArea').style.display = 'none';
+
+    fetch(`/api/evaluate/search?q=${encodeURIComponent(query)}&model=${model}`)
+        .then(r => r.json())
+        .then(data => {
+            document.getElementById('evalLoading').style.display = 'none';
+            document.getElementById('evalArea').style.display = 'block';
+
+            currentResults = data.results;
+            currentJudgments = new Array(data.results.length).fill(null); // null = 未标注
+
+            const modelNames = {
+                'vsm': '向量空间模型 (VSM)',
+                'bm25': 'BM25 算法',
+                'index': '倒排索引',
+                'dense': 'Dense (BGE 语义)',
+                'hybrid': 'Hybrid (BM25+Dense)',
+            };
+            document.getElementById('evalModelName').textContent = modelNames[model] || model;
+            document.getElementById('evalTotal').textContent = data.total;
+
+            renderResults();
+        })
+        .catch(err => {
+            document.getElementById('evalLoading').style.display = 'none';
+            alert('搜索失败: ' + err.message);
+        });
+}
+
+function renderResults() {
+    const container = document.getElementById('evalResults');
+    let html = '';
+
+    currentResults.forEach((r, i) => {
+        let stateClass = 'neutral';
+        if (currentJudgments[i] === 1) stateClass = 'relevant';
+        if (currentJudgments[i] === 0) stateClass = 'not-relevant';
+
+        html += `
+        <div class="card result-item mb-2 ${stateClass}" id="result-${i}">
+            <div class="card-body py-3">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div class="flex-grow-1">
+                        <div class="d-flex align-items-center mb-1">
+                            <span class="badge bg-secondary me-2">#${r.id}</span>
+                            <span class="badge bg-info me-2">得分: ${r.score.toFixed(4)}</span>
+                            <strong>${escapeHtml(r.title)}</strong>
+                        </div>
+                        <p class="text-muted small mb-1">${escapeHtml(r.snippet || '')}</p>
+                        <div class="text-muted small">
+                            <span class="me-2"><i class="fas fa-calendar"></i> ${r.publish_time || '-'}</span>
+                            <span class="me-2"><i class="fas fa-user"></i> ${r.author || '-'}</span>
+                            ${r.url ? `<a href="${escapeHtml(r.url)}" target="_blank" class="text-primary"><i class="fas fa-link"></i> 原文</a>` : ''}
+                        </div>
+                    </div>
+                    <div class="ms-3 text-nowrap">
+                        <button class="btn btn-sm btn-outline-success relevance-btn mb-1 ${currentJudgments[i] === 1 ? 'active' : ''}"
+                                onclick="markRelevant(${i})" id="rel-btn-${i}">
+                            <i class="fas fa-check"></i> 相关
+                        </button>
+                        <button class="btn btn-sm btn-outline-danger relevance-btn ${currentJudgments[i] === 0 ? 'active' : ''}"
+                                onclick="markNotRelevant(${i})" id="nrel-btn-${i}">
+                            <i class="fas fa-times"></i> 不相关
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>`;
+    });
+
+    container.innerHTML = html;
+
+    // 滚动到结果区域
+    document.getElementById('evalArea').scrollIntoView({ behavior: 'smooth' });
+}
+
+function markRelevant(idx) {
+    currentJudgments[idx] = 1;
+    updateResultStyle(idx);
+}
+
+function markNotRelevant(idx) {
+    currentJudgments[idx] = 0;
+    updateResultStyle(idx);
+}
+
+function updateResultStyle(idx) {
+    const el = document.getElementById('result-' + idx);
+    el.classList.remove('relevant', 'not-relevant', 'neutral');
+    if (currentJudgments[idx] === 1) el.classList.add('relevant');
+    else if (currentJudgments[idx] === 0) el.classList.add('not-relevant');
+    else el.classList.add('neutral');
+}
+
+function markAllRelevant() {
+    currentJudgments = new Array(currentResults.length).fill(1);
+    currentResults.forEach((_, i) => updateResultStyle(i));
+}
+
+function markAllNotRelevant() {
+    currentJudgments = new Array(currentResults.length).fill(0);
+    currentResults.forEach((_, i) => updateResultStyle(i));
+}
+
+function submitEvaluation() {
+    // 检查是否全部标注
+    if (currentJudgments.some(j => j === null)) {
+        const unmarked = currentJudgments.reduce((acc, j, i) => j === null ? acc + (i+1) + ' ' : acc, '');
+        if (!confirm(`还有未标注的结果（位置: ${unmarked}），未标注的结果将视为不相关。确定提交吗？`)) {
+            return;
+        }
+    }
+
+    // 将 null 转为 0
+    const judgments = currentJudgments.map(j => j === null ? 0 : j);
+
+    const totalRelevantInput = document.getElementById('totalRelevant').value;
+    const payload = {
+        query: currentQuery,
+        model_type: currentModel,
+        results: currentResults,
+        judgments: judgments
+    };
+    if (totalRelevantInput) {
+        payload.total_relevant = parseInt(totalRelevantInput);
+    }
+
+    fetch('/api/evaluate/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+    })
+    .then(r => r.json())
+    .then(data => {
+        if (data.error) {
+            alert('提交失败: ' + data.error);
+            return;
+        }
+        showMetrics(data.metrics);
+    })
+    .catch(err => {
+        alert('提交失败: ' + err.message);
+    });
+}
+
+function showMetrics(metrics) {
+    document.getElementById('metricsArea').style.display = 'block';
+
+    const metricItems = [
+        { key: 'P@1', label: 'P@1', icon: 'fa-bullseye', color: 'primary' },
+        { key: 'P@5', label: 'P@5', icon: 'fa-chart-line', color: 'success' },
+        { key: 'P@10', label: 'P@10', icon: 'fa-chart-line', color: 'success' },
+        { key: 'P@20', label: 'P@20', icon: 'fa-chart-line', color: 'success' },
+        { key: 'AP', label: '平均准确率 (AP)', icon: 'fa-star', color: 'warning' },
+        { key: 'NDCG@10', label: 'NDCG@10', icon: 'fa-trophy', color: 'info' },
+        { key: 'Recall', label: '召回率', icon: 'fa-search-plus', color: 'danger' },
+        { key: 'relevant_found', label: '检出相关文档', icon: 'fa-check-circle', color: 'dark' },
+    ];
+
+    let html = '';
+    metricItems.forEach(m => {
+        const val = metrics[m.key] !== undefined ? metrics[m.key] : '-';
+        const display = typeof val === 'number' ? val.toFixed(4) : val;
+        html += `
+        <div class="col-md-3 mb-3">
+            <div class="card metrics-card bg-${m.color} h-100">
+                <div class="card-body text-center">
+                    <i class="fas ${m.icon} mb-2"></i>
+                    <div class="metric-label">${m.label}</div>
+                    <div class="metric-value">${display}</div>
+                </div>
+            </div>
+        </div>`;
+    });
+
+    document.getElementById('metricsCards').innerHTML = html;
+    document.getElementById('metricsArea').scrollIntoView({ behavior: 'smooth' });
+}
+
+function resetEvaluation() {
+    currentResults = [];
+    currentJudgments = [];
+    currentQuery = '';
+    currentModel = '';
+    document.getElementById('evalArea').style.display = 'none';
+    document.getElementById('metricsArea').style.display = 'none';
+    document.getElementById('evalEmpty').style.display = 'block';
+    document.getElementById('evalQuery').value = '';
+    document.getElementById('evalQuery').focus();
+}
+
+function escapeHtml(str) {
+    if (!str) return '';
+    const div = document.createElement('div');
+    div.textContent = str;
+    return div.innerHTML;
+}
+</script>
+{% endblock %}

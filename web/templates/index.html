@@ -1,0 +1,235 @@
+{% extends "base.html" %}
+
+{% block title %}信息检索系统 - 首页{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <!-- 主标题区域 -->
+        <div class="text-center mb-5" data-animate>
+            <div class="mb-4">
+                <div class="feature-icon mx-auto mb-3" style="width: 120px; height: 120px;">
+                    <i class="fas fa-search fa-3x"></i>
+                </div>
+            </div>
+            <h1 class="display-4 mb-3 fw-bold">
+                信息检索系统
+            </h1>
+            <p class="lead text-muted mb-4">
+                基于VSM、BM25和倒排索引的智能文档检索平台
+            </p>
+            <div class="d-flex justify-content-center gap-2 mb-4">
+                <span class="badge bg-primary rounded-pill px-3 py-2">
+                    <i class="fas fa-brain me-1"></i>VSM算法
+                </span>
+                <span class="badge bg-success rounded-pill px-3 py-2">
+                    <i class="fas fa-chart-line me-1"></i>BM25算法
+                </span>
+                <span class="badge bg-info rounded-pill px-3 py-2">
+                    <i class="fas fa-project-diagram me-1"></i>倒排索引
+                </span>
+            </div>
+        </div>
+
+        <!-- 搜索框 -->
+        <div class="card shadow-sm mb-5 border-0" data-animate>
+            <div class="card-body p-4">
+                <form action="{{ url_for('search') }}" method="GET" class="search-form position-relative">
+                    <div class="input-group input-group-lg">
+                        <span class="input-group-text bg-transparent border-end-0">
+                            <i class="fas fa-search text-primary"></i>
+                        </span>
+                        <input type="text"
+                               class="form-control form-control-lg border-start-0"
+                               name="q"
+                               placeholder="输入搜索关键词，体验智能检索..."
+                               required
+                               autofocus>
+                        <button class="btn btn-primary btn-lg px-4" type="submit">
+                            <i class="fas fa-search me-1"></i> 搜索
+                        </button>
+                    </div>
+                    <div class="text-center mt-3">
+                        <small class="text-muted">
+                            <i class="fas fa-lightbulb me-1"></i>
+                            试试搜索: "机器学习", "信息检索", "数据挖掘"
+                        </small>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- 统计信息 -->
+        <div class="row mb-5">
+            <div class="col-md-4 mb-3" data-animate>
+                <div class="card card-3d stats-card border-0">
+                    <div class="card-body text-center">
+                        <div class="feature-icon mx-auto mb-3" style="width: 70px; height: 70px;">
+                            <i class="fas fa-file-alt fa-2x"></i>
+                        </div>
+                        <h2 class="number-animate text-primary fw-bold mb-2">{{ total_docs }}</h2>
+                        <p class="text-muted mb-0 small">文档总数</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3" data-animate>
+                <div class="card card-3d stats-card border-0">
+                    <div class="card-body text-center">
+                        <div class="feature-icon mx-auto mb-3" style="width: 70px; height: 70px;">
+                            <i class="fas fa-cogs fa-2x"></i>
+                        </div>
+                        <h2 class="number-animate text-success fw-bold mb-2">3</h2>
+                        <p class="text-muted mb-0 small">检索模型</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3" data-animate>
+                <div class="card card-3d stats-card border-0">
+                    <div class="card-body text-center">
+                        <div class="feature-icon mx-auto mb-3" style="width: 70px; height: 70px;">
+                            <i class="fas fa-bolt fa-2x"></i>
+                        </div>
+                        <h2 class="number-animate text-info fw-bold mb-2">< 100ms</h2>
+                        <p class="text-muted mb-0 small">响应时间</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 功能介绍 -->
+        <div class="row" data-animate>
+            <div class="col-lg-4 mb-4">
+                <div class="card card-3d h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon mb-4" style="animation-delay: 0.1s;">
+                            <i class="fas fa-vector-square fa-3x text-primary"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">向量空间模型</h4>
+                        <p class="text-muted mb-3">
+                            基于TF-IDF和余弦相似度的经典检索算法，适合处理中文文档
+                        </p>
+                        <div class="d-flex justify-content-center gap-2">
+                            <span class="badge bg-primary-subtle text-primary border">TF-IDF</span>
+                            <span class="badge bg-primary-subtle text-primary border">余弦相似度</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="card card-3d h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon mb-4" style="animation-delay: 0.2s;">
+                            <i class="fas fa-chart-line fa-3x text-success"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">BM25算法</h4>
+                        <p class="text-muted mb-3">
+                            考虑词频饱和和文档长度归一化的概率检索模型，效果更优
+                        </p>
+                        <div class="d-flex justify-content-center gap-2">
+                            <span class="badge bg-success-subtle text-success border">词频饱和</span>
+                            <span class="badge bg-success-subtle text-success border">长度归一化</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="card card-3d h-100 border-0 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="feature-icon mb-4" style="animation-delay: 0.3s;">
+                            <i class="fas fa-project-diagram fa-3x text-info"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">倒排索引</h4>
+                        <p class="text-muted mb-3">
+                            高效的布尔检索和片段生成，支持复杂查询操作
+                        </p>
+                        <div class="d-flex justify-content-center gap-2">
+                            <span class="badge bg-info-subtle text-info border">布尔检索</span>
+                            <span class="badge bg-info-subtle text-info border">片段生成</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 数据来源 -->
+        <div class="card mt-5 border-0 shadow-sm" data-animate>
+            <div class="card-header bg-gradient border-0" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+                <h5 class="mb-0 fw-bold">
+                    <i class="fas fa-database me-2"></i> 多源数据支持
+                </h5>
+            </div>
+            <div class="card-body p-4">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="d-flex align-items-start">
+                            <div class="feature-icon me-3" style="width: 50px; height: 50px; animation-delay: 0.1s;">
+                                <i class="fas fa-file-alt fa-lg text-primary"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-2">arXiv学术论文</h6>
+                                <p class="small text-muted mb-2">
+                                    计算机科学领域学术论文，包含信息检索、机器学习等前沿主题
+                                </p>
+                                <div class="d-flex gap-1">
+                                    <span class="badge bg-primary-subtle text-primary small">学术性</span>
+                                    <span class="badge bg-primary-subtle text-primary small">前沿技术</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="d-flex align-items-start">
+                            <div class="feature-icon me-3" style="width: 50px; height: 50px; animation-delay: 0.2s;">
+                                <i class="fas fa-newspaper fa-lg text-success"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-2">人民网新闻报道</h6>
+                                <p class="small text-muted mb-2">
+                                    权威中文新闻报道，涵盖政治、经济、社会等多个重要领域
+                                </p>
+                                <div class="d-flex gap-1">
+                                    <span class="badge bg-success-subtle text-success small">权威性</span>
+                                    <span class="badge bg-success-subtle text-success small">实时性</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="d-flex align-items-start">
+                            <div class="feature-icon me-3" style="width: 50px; height: 50px; animation-delay: 0.3s;">
+                                <i class="fas fa-code fa-lg text-info"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-2">博客园技术博客</h6>
+                                <p class="small text-muted mb-2">
+                                    专业IT技术文章，包括编程实践、系统架构、数据库优化等
+                                </p>
+                                <div class="d-flex gap-1">
+                                    <span class="badge bg-info-subtle text-info small">实践性</span>
+                                    <span class="badge bg-info-subtle text-info small">技术深度</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 快速开始提示 -->
+        <div class="alert alert-info mt-4 border-0" role="alert" data-animate>
+            <div class="d-flex align-items-center">
+                <div class="feature-icon me-3" style="width: 40px; height: 40px;">
+                    <i class="fas fa-rocket fa-lg text-info"></i>
+                </div>
+                <div>
+                    <h6 class="alert-heading mb-1">快速开始</h6>
+                    <p class="mb-0 small">
+                        在上方搜索框中输入关键词，选择不同的检索算法，体验智能文档检索的强大功能！
+                        <br>支持中文分词、相关性排序、结果高亮等高级特性。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

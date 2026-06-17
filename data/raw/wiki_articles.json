@@ -1,0 +1,502 @@
+[
+  {
+    "title": "人工智能",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD",
+    "content": "人工智能（英语：artificial intelligence，缩写为AI），是指计算机系统执行通常与人类智能相关的任务的能力，例如学习、推理、解决问题、感知和决策。它是工程学、数学和计算机科学的一个研究领域，旨在开发和研究方法及软件，使机器能够感知其环境，并利用机器学习和智能采取行动，以最大化实现既定目标的机会。\n人工智能应用中较为知名的例子包括高级网络搜索引擎、聊天机器人、虚拟助手、自动驾驶汽车，以及在策略游戏（如国际象棋和围棋）中的对弈和分析。自2020年代以来，生成式人工智能已被广泛用于根据文本提示生成图像、音频和视频。\n人工智能研究的传统目标包括学习、推理、知识表示、规划、自然语言处理和感知，以及对机器人学的支持。为实现这些目标，人工智能研究人员使用了包括状态空间搜索和数学优化、形式逻辑、人工神经网络，以及基于统计学、运筹学和经济学的方法在内的技术。人工智能还借鉴了心理学、语言学、哲学、神经科学和其他领域。 一些公司，如OpenAI、Google DeepMind和Meta，旨在创造人工通用智能（AGI）——即能够在几乎所有认知任务上至少达到与人类同等水平的AI。\n人工智能作为一门学科于1956年成立，该领域在其历史中经历了多次乐观的循环，随后是失望和资金流失的时期，即所谓的AI寒冬。2012年后，随着图形处理器开始被用于加速神经网络，且深度学习超越了以往的人工智能技术，资金和兴趣大幅增加。2017年后，随着Transformer架构的出现，这种增长进一步加速。在2020年代，人工智能热潮与生成式人工智能的进步同步发生，后者使得媒体的创建和修改成为可能。除了人工智能安全以及使用AI所带来的意外后果和危害之外，伦理问题、长期影响以及潜在的存在风险也已引发了对人工智能监管的讨论。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:33:23",
+    "word_count": 755,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png",
+        "local_path": "data/images/wiki_001_02.png",
+        "caption": "Dall-e 3 (jan '24) artificial intelligence icon"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Kismet_robot_at_MIT_Museum.jpg/960px-Kismet_robot_at_MIT_Museum.jpg",
+        "local_path": "data/images/wiki_001_03.jpg",
+        "caption": "Kismet robot at MIT Museum"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Shadow_Hand_Bulb_large.jpg/960px-Shadow_Hand_Bulb_large.jpg",
+        "local_path": "data/images/wiki_001_04.jpg",
+        "caption": "Shadow Hand Bulb large"
+      }
+    ],
+    "image_count": 3
+  },
+  {
+    "title": "机器学习",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0",
+    "content": "机器学习（英语：machine learning，简称ML）是人工智能的一个分支。机器学习理论主要是设计和分析一些让计算机可以自动“学习”的算法。机器学习算法是一类从数据中自动分析获得规律，并利用规律对未知数据进行预测的算法。因为学习算法中涉及了大量的统计学理论，机器学习与推断统计学联系尤为密切，也被称为统计学习理论。算法设计方面，机器学习理论关注可以实现的，行之有效的学习算法（要防止错误累积）。很多推论问题属于非程序化決策，所以部分的机器学习研究是开发容易处理的近似算法。\n机器学习已广泛应用于数据挖掘、计算机视觉、自然语言处理、生物特征识别、搜索引擎、医学诊断、检测信用卡欺诈、证券市场分析、DNA序列测序、语音和手写识别、游戏和机器人等领域。机器学习在近30多年已发展为一门多领域科际集成，涉及概率论、统计学、逼近论、凸分析、计算复杂性理论、信息论等多门学科。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:33:30",
+    "word_count": 385,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png",
+        "local_path": "data/images/wiki_002_01.png",
+        "caption": "Dall-e 3 (jan '24) artificial intelligence icon"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Decision_Tree.jpg",
+        "local_path": "data/images/wiki_002_02.jpg",
+        "caption": "Decision Tree"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Supervised_and_unsupervised_learning.png",
+        "local_path": "data/images/wiki_002_03.png",
+        "caption": "Supervised and unsupervised learning"
+      }
+    ],
+    "image_count": 3
+  },
+  {
+    "title": "深度学习",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0",
+    "content": "深度学习（英语：deep learning）是机器学习的分支，是一种以人工神经网络为架构，对资料进行表征学习的算法。深度学习中的形容词“深度”是指在网络中使用多层。 早期的工作表明，线性感知器不能成为通用分类器，但具有非多项式激活函数和一个无限宽度隐藏层的网络可以成为通用分类器。\n深度学习是机器学习中一种基于对数据进行表征学习的算法。观测值（例如一幅图像）可以使用多种方式来表示，如每个像素强度值的向量，或者更抽象地表示成一系列边、特定形状的区域等。而使用某些特定的表示方法更容易从实例中学习任务（例如，人脸识别或面部表情识别）。深度学习的好处是用非监督式或半监督式的特征学习和分层特征提取高效算法来替代手工获取特征。\n表征学习的目标是寻求更好的表示方法并建立更好的模型来从大规模未标记数据中学习这些表示方法。表示方法来自神经科学，并松散地建立在类似神经系统中的信息处理和对通信模式的理解上，如神经编码，试图定义拉动神经元的反应之间的关系以及大脑中的神经元的电活动之间的关系。\n至今已有数种深度学习框架，如深度神经网络、卷积神经网络和深度置信网络和循环神经网络已被应用在计算机视觉、语音识别、自然语言处理、音频识别与生物信息学等领域并获取了极好的效果。\n另外，“深度学习”已成为时髦术语，或者说是人工神经网络的品牌重塑。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:33:36",
+    "word_count": 561,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png",
+        "local_path": "data/images/wiki_003_01.png",
+        "caption": "Dall-e 3 (jan '24) artificial intelligence icon"
+      }
+    ],
+    "image_count": 1
+  },
+  {
+    "title": "自然语言处理",
+    "url": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E5%A4%84%E7%90%86",
+    "content": "自然语言处理（英语：Natural Language Processing，缩写作 NLP）是人工智能和语言学领域的交叉学科，研究计算机处理、理解与生成人类语言的技术。此领域探讨如何处理及运用自然语言；自然语言处理包括多方面和步骤，基本有认知、理解、生成等部分。\n自然语言认知和理解是让电脑把输入的语言变成结构化符号与语义关系，然后根据目的再处理。自然语言生成系统则是把计算机数据转化为自然语言。\n自然语言处理要研制表示语言能力和语言应用的模型, 建立计算框架来实现并完善语言模型，并根据语言模型设计各种实用系统及探讨这些系统的评测技术。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:33:51",
+    "word_count": 269,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png",
+        "local_path": "data/images/wiki_004_01.png",
+        "caption": "Dall-e 3 (jan '24) artificial intelligence icon"
+      }
+    ],
+    "image_count": 1
+  },
+  {
+    "title": "信息檢索",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E6%81%AF%E6%AA%A2%E7%B4%A2",
+    "content": "信息检索（英语：Information Retrieval）是从信息资源集合获得与信息需求相关的信息资源的活动。搜索可以基于全文或其他基于内容的索引。\n自动信息检索系统用于减少所谓的“信息过载”。许多大学和公共图书馆使用IR系统提供图书、期刊和其他文件的访问。Web搜索引擎是最常见的IR应用程序。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:33:54",
+    "word_count": 149,
+    "images": [],
+    "image_count": 0
+  },
+  {
+    "title": "搜索引擎",
+    "url": "https://zh.wikipedia.org/wiki/%E6%90%9C%E7%B4%A2%E5%BC%95%E6%93%8E",
+    "content": "搜索引擎（英语：search engine）是一种信息检索系统，旨在协助搜索存储在计算机系统中的信息。搜索结果一般被称为“hits”，通常会以表单的形式列出。网络搜索引擎是最常见、公开的一种搜索引擎，其功能为搜索万维网上储存的信息。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:33:56",
+    "word_count": 116,
+    "images": [],
+    "image_count": 0
+  },
+  {
+    "title": "神经网络",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C",
+    "content": "神经网络（neural network）是在动物、人类或计算机系统中形成神经系统结构的神经元互联群或神经元模拟，可能指：\n\n神经回路（neural circuit），是由生物的神经元、细胞、触点等组成的神经网络。\n动物神经网（nerve net），是一种径向对称的生物神经系统。\n人工神经网络（artificial neural network），是一种应用类似于大脑神经突触联接的结构进行信息处理的数学模型。在工程与学术界也常直接简称为“神经网络”或“类神经网络”。\n卷积神经网络（convolutional neural network），一种深度神经网络，常用于视觉图像分析。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:33:59",
+    "word_count": 291,
+    "images": [],
+    "image_count": 0
+  },
+  {
+    "title": "计算机视觉",
+    "url": "https://zh.wikipedia.org/wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89",
+    "content": "计算机视觉（Computer vision）是一门研究如何使机器“看”的科学，更进一步的说，就是指用摄像机和计算机代替人眼对目标进行识别、跟踪和测量等机器视觉，并进一步做图像处理，用计算机处理成为更适合人眼观察或传送给仪器检测的图像。\n作为一门科学学科，计算机视觉研究相关的理论和技术，试图建立能够从图像或者多维数据中获取“信息”的人工智能系统。这里所指的信息指香农定义的，可以用来帮助做一个“决定”的信息。因为感知可以看作是从感官信号中提取信息，所以计算机视觉也可以看作是研究如何使人工系统从图像或多维数据中“感知”的科学。\n作为一个工程学科，计算机视觉寻求基于相关理论与模型来建立计算机视觉系统。这类系统的组成部分包括：\n\n过程控制（例如工业机器人和无人驾驶汽车）\n事件监测（例如图像监测）\n信息组织（例如图像数据库和图像序列的索引建立）\n物体与环境建模（例如工业检查，医学图像分析和拓扑建模）\n交互（如“人机互动的输入设备”）\n计算机视觉同样可以被看作是生物视觉的一个补充。在生物视觉领域中，人类和各种动物的视觉都得到了研究，从而建立了这些视觉系统感知信息过程中所使用的物理模型。另一方面，在计算机视觉中，靠软件和硬件实现的人工智能系统得到了研究与描述。生物视觉与计算机视觉进行的学科间交流为彼此都带来了巨大价值。\n计算机视觉包含如下一些分支：画面重建，事件监测，目标跟踪，目标识别，机器学习，索引建立，图像恢复等。\n计算机视觉是一门通过算法解析图像或多维数据，模拟人类视觉感知的科学。其核心任务是实现目标的识别、跟踪、测量及场景理解，并生成可供决策的信息（Shannon, 1948）。作为交叉学科，它融合了人工智能、信号处理、物理学和神经科学等领域的方法论。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:34:07",
+    "word_count": 734,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/CVoverview.jpg",
+        "local_path": "data/images/wiki_008_02.jpg",
+        "caption": "CVoverview"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Dall-e_3_%28jan_%2724%29_artificial_intelligence_icon.png",
+        "local_path": "data/images/wiki_008_03.png",
+        "caption": "Dall-e 3 (jan '24) artificial intelligence icon"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/NASA_Mars_Rover.jpg/960px-NASA_Mars_Rover.jpg",
+        "local_path": "data/images/wiki_008_04.jpg",
+        "caption": "NASA Mars Rover"
+      }
+    ],
+    "image_count": 3
+  },
+  {
+    "title": "大型语言模型",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9E%8B%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B",
+    "content": "大型语言模型（英语：large language model，LLM），也称大语言模型，简称大模型，是一种基于人工神经网络的语言模型。其名称中的“大型”指模型具有庞大的参数量（通常在数十亿至数万亿级别，如GPT-3含1750亿参数）以及巨大的训练数据规模。大语言模型通常采用自监督机器学习方法，从而能够基于海量无标注的文本进行训练。大语言模型专为自然语言处理任务而设计，尤其适用于语言生成。其中包含Gemini和GPT-4o在内的部分多模态大模型能够同时处理文字、图片、音频和视频等不同输入形式。规模最大、功能最强大的LLM基本采用生成式预训练 Transformer (GPT) 模型，它们为ChatGPT、Gemini、Perplexity和Claude等聊天机器人提供了核心功能。这些模型能够预测人类语言语料库中固有的句法、语义和本体信息，且展示出相当多训练期间“记住”的关于世界的常识。但它们也继承了训练数据中存在的误差和偏差。 \n由于大语言模型的记忆和泛化能力强大，其通常能用作通用模型：即使在没有针对特定任务（例如情感分析、命名实体识别、文本翻译、摘要生成或数学推理）进行训练的情况下，LLM往往也能够在这些任务中表现出色。 而这些功能以往通常需要定制系统才能实现。\n此外，基于其跨任务泛化能力，也可以针对特定任务对LLM进行微调，或通过提示工程进行引导，从而在极少量特定任务数据下实现或增强特定功能，如对话代理、代码生成、知识检索和自动推理等功能。\nLLM源于早期的统计语言模型、神经概率语言模型和循环神经网络方法。2017年推出的Transformer架构用自注意力机制取代了循环，从而实现了高效的并行化、更长的上下文处理能力以及在前所未有的数据量上进行可扩展的训练。 这项创新催生了GPT、BERT及其后续模型，这些模型展现出了大规模涌现行为，例如少样本学习和组合推理。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:34:17",
+    "word_count": 794,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Estimated_training_cost_of_some_AI_models_-_2024_AI_index.jpg/960px-Estimated_training_cost_of_some_AI_models_-_2024_AI_index.jpg",
+        "local_path": "data/images/wiki_009_01.jpg",
+        "caption": "Estimated training cost of some AI models - 2024 AI index"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Multiple_attention_heads.png",
+        "local_path": "data/images/wiki_009_02.png",
+        "caption": "Multiple attention heads"
+      }
+    ],
+    "image_count": 2
+  },
+  {
+    "title": "数据挖掘",
+    "url": "https://zh.wikipedia.org/wiki/%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98",
+    "content": "数据挖掘（英语：Data mining）是一个跨学科的计算机科学分支。它是用人工智能、机器学习、统计学和数据库的交叉方法在相对较大型的数据集中发现模式的计算过程。\n数据挖掘过程的总体目标是从一个数据集中提取信息，并将其转换成可理解的结构，以进一步使用。除了原始分析步骤，它还涉及到数据库和数据管理方面、数据预处理、模型与推断方面考量、兴趣度度量、复杂度的考虑，以及发现结构、可视化及在线更新等后处理。数据挖掘是“数据库知识发现”（Knowledge-Discovery in Databases, KDD）的分析步骤，本质上属于机器学习的范畴。\n类似词语“资料采矿”、“数据捕鱼”和“数据探测”指用数据挖掘方法来采样（可能）过小以致无法可靠地统计推断出所发现任何模式的有效性的更大总体数据集的部分。不过这些方法可以建立新的假设来检验更大数据总体。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:34:22",
+    "word_count": 373,
+    "images": [],
+    "image_count": 0
+  },
+  {
+    "title": "语音识别",
+    "url": "https://zh.wikipedia.org/wiki/%E8%AF%AD%E9%9F%B3%E8%AF%86%E5%88%AB",
+    "content": "语音识别（speech recognition）技术，也被称为自动语音识别（英语：Automatic Speech Recognition, ASR）、电脑语音识别（英语：Computer Speech Recognition）或是语音转文本识别（英语：Speech To Text, STT），其目标是以电脑自动将人类的语音内容转换为相应的文字。与说话人识别及说话人确认不同，后者尝试识别或确认发出语音的说话人而非其中所包含的词汇内容。\n语音识别技术的应用包括语音拨号、语音导航、室内设备控制、语音文档检索、简单的听写数据录入等。语音识别技术与其他自然语言处理技术如机器翻译及语音合成技术相结合，可以构建出更加复杂的应用，例如语音到语音的翻译。\n语音识别技术所涉及的领域包括：信号处理、模式识别、概率论和信息论、发声机理和听觉机理、人工智能等等。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:34:37",
+    "word_count": 374,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Nasal.png",
+        "local_path": "data/images/wiki_012_01.png",
+        "caption": "Nasal"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Plosive.png",
+        "local_path": "data/images/wiki_012_02.png",
+        "caption": "Plosive"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Vowel_voice_123.png/960px-Vowel_voice_123.png",
+        "local_path": "data/images/wiki_012_03.png",
+        "caption": "Vowel voice 123"
+      }
+    ],
+    "image_count": 3
+  },
+  {
+    "title": "知識圖譜",
+    "url": "https://zh.wikipedia.org/wiki/%E7%9F%A5%E8%AD%98%E5%9C%96%E8%AD%9C",
+    "content": "知识图谱（英语：Knowledge Graph），是结构化的语义知识库，用于以符号形式描述物理世界中的概念及其相互关系。其基本组成单位是“实体-关系-实体”三元组，以及实体及其相关属性-值对，实体间通过关系相互联结，构成网状的知识结构。知识图谱可以实现Web从网页链接向概念链接转变，支持用户按主题而不是字符串检索，真正实现语义检索。基于知识图谱的搜索引擎，能够以图形方式向用户反馈结构化的知识，用户不必浏览大量网页即能准确定位和深度获取知识。\n在知识表示中，知识图谱是一种知识库，其中的数据通过图结构的数据模型或拓扑整合而成。知识图谱通常被用来存储彼此之间具有相互联系的实体。1980年代后期，格罗宁根大学和特文特大学联合启动了一个名为知识图谱的项目。Google、Bing和Yahoo等搜索引擎均已引入知识图谱并在搜索界面的右侧显示。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:34:40",
+    "word_count": 369,
+    "images": [],
+    "image_count": 0
+  },
+  {
+    "title": "强化学习",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0",
+    "content": "强化学习（英语：Reinforcement learning，简称RL）是机器学习中的一个领域，强调如何基于环境而行动，以取得最大化的预期利益。强化学习是除了监督学习和非监督学习之外的第三种基本的机器学习方法。与监督学习不同的是，强化学习不需要带标签的输入输出对，同时也无需对非最优解的精确地纠正。其关注点在于寻找（对未知领域的）探索和（对已有知识的）利用的平衡，强化学习中的“探索-利用”的交换，在多臂赌博机问题和有限MDP中研究得最多。\n其灵感来源于心理学中的行为主义理论，即有机体如何在环境给予的奖励或惩罚的刺激下，逐步形成对刺激的预期，产生能获得最大利益的习惯性行为。这个方法具有普适性，因此在其他许多领域都有研究，例如博弈论、控制论、运筹学、信息论、仿真优化、多智能体系统、群体智能、统计学以及遗传算法。在运筹学和控制理论研究的语境下，强化学习被称作“近似动态规划”（approximate dynamic programming，ADP）。在最优控制理论中也有研究这个问题，虽然大部分的研究是关于最优解的存在和特性，并非是学习或者近似方面。在经济学和博弈论中，强化学习被用来解释在有限理性的条件下如何出现平衡。\n在强化学习问题中，智能体（agent）与环境的交互通常被抽象为马尔可夫决策过程（Markov decision processes，MDP），因为很多强化学习算法在这种假设下才能使用动态规划的方法。传统的动态规划方法和强化学习算法的主要区别是，后者不需要关于MDP的知识，而且针对无法找到确切方法的大规模MDP。\n对于时刻\n  \n    \n      \n        t\n      \n    \n    {\\displaystyle t}\n  \n下观测（observation）\n  \n    \n      \n        \n          o\n          \n            t\n          \n        \n        ∈\n        O\n      \n    \n    {\\displaystyle o_{t}\\in O}\n  \n与环境实际状态\n  \n    \n      \n        \n          s\n          \n            t\n          \n        \n        ∈\n        S\n      \n    \n    {\\displaystyle s_{t}\\in S}\n  \n的关系，MDP可以被分为：\n\n完全可观测MDP，若\n  \n    \n      \n        \n          o\n          \n            t\n          \n        \n        =\n        \n          s\n          \n            t\n          \n        \n      \n    \n    {\\displaystyle o_{t}=s_{t}}\n  \n\n部分可观测MDP (POMDP)，若\n  \n    \n      \n        \n          o\n          \n            t\n          \n        \n        ⊂\n        \n          s\n          \n            t\n          \n        \n      \n    \n    {\\displaystyle o_{t}\\subset s_{t}}\n  \n\n对于Q-learning，其对应的策略\n  \n    \n      \n        π\n      \n    \n    {\\displaystyle \\pi }\n  \n可被定义为：\n\n  \n    \n      \n        π\n        (\n        a\n        |\n        s\n        )\n        =\n        \n          \n            \n              e\n              \n                Q\n                (\n                s\n                ,\n                a\n                )\n                \n                  /\n                \n                τ\n              \n            \n            \n              \n                ∑\n                \n                  \n                    a\n                    \n                      ′\n                    \n                  \n                  ∈\n                  A\n                \n              \n              \n                e\n                \n                  Q\n                  (\n                  s\n                  ,\n                  \n                    a\n                    \n                      ′\n                    \n                  \n                  )\n                  \n                    /\n                  \n                  τ\n                \n              \n            \n          \n        \n      \n    \n    {\\displaystyle \\pi (a\\vert s)={\\frac {e^{Q(s,a)/\\tau }}{\\sum _{a^{\\prime }\\in A}e^{Q(s,a^{\\prime })/\\tau }}}}\n  \n\n其中\n  \n    \n      \n        τ\n        ∈\n        \n          \n            R\n          \n          \n            +\n          \n        \n      \n    \n    {\\displaystyle \\tau \\in \\mathbb {R} ^{+}}\n  \n为温度参数，用于控制策略的随机程度。\n  \n    \n      \n        τ\n      \n    \n    {\\displaystyle \\tau }\n  \n趋于0时，策略趋于贪心策略（\n  \n    \n      \n        \n          \n            a\n            r\n            g\n            m\n            a\n            x\n          \n          \n            a\n            ∈\n            A\n          \n        \n        Q\n        (\n        s\n        ,\n        a\n        )\n      \n    \n    {\\displaystyle \\mathrm {argmax} _{a\\in A}Q(s,a)}\n  \n）；\n  \n    \n      \n        τ\n      \n    \n    {\\displaystyle \\tau }\n  \n趋于正无穷时，策略趋于均匀随机。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:34:43",
+    "word_count": 3484,
+    "images": [],
+    "image_count": 0
+  },
+  {
+    "title": "生成对抗网络",
+    "url": "https://zh.wikipedia.org/wiki/%E7%94%9F%E6%88%90%E5%AF%B9%E6%8A%97%E7%BD%91%E7%BB%9C",
+    "content": "生成对抗网络（英语：Generative Adversarial Network，简称GAN）是非监督式学习的一种方法，通过两个神经网络相互博弈的方式进行学习。该方法由伊恩·古德费洛等人于2014年提出。\n生成对抗网络由一个生成网络与一个判别网络组成。生成网络从潜在空间（latent space）中随机取样作为输入，其输出结果需要尽量模仿训练集中的真实样本。判别网络的输入则为真实样本或生成网络的输出，其目的是将生成网络的输出从真实样本中尽可能分辨出来。而生成网络则要尽可能地欺骗判别网络。两个网络相互对抗、不断调整参数，最终目的是使判别网络无法判断生成网络的输出结果是否真实。\n\n生成对抗网络常用于生成以假乱真的图片。此外，该方法还被用于视频帧预测、三维物体模型等。\n生成对抗网络虽然最开始提出是为了无监督学习，但经证明对半监督学习、完全监督学习、强化学习GAIL（Generative Adversarial Imitation Learning）通过逆强化学习框架实现策略优化也有效。 在2016年的一个研讨会上，杨立昆称生成式对抗网络为“机器学习这二十年来最酷的想法”。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:34:52",
+    "word_count": 490,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/GAN_deepfake_white_girl.jpg/960px-GAN_deepfake_white_girl.jpg",
+        "local_path": "data/images/wiki_015_01.jpg",
+        "caption": "GAN deepfake white girl"
+      }
+    ],
+    "image_count": 1
+  },
+  {
+    "title": "艾伦·图灵",
+    "url": "https://zh.wikipedia.org/wiki/%E8%89%BE%E4%BC%A6%C2%B7%E5%9B%BE%E7%81%B5",
+    "content": "艾伦·麦席森·图灵，OBE，FRS（英语：Alan Mathison Turing，又译阿兰·图灵，Turing也常翻译成涂林或者杜林，1912年6月23日—1954年6月7日），英国计算机科学家、数学家、逻辑学家、密码分析学家和理论生物学家，他被誉为计算机科学与人工智能之父。\n二次世界大战期间，“Hut 8”小组，负责德国海军密码分析。 期间他设计了一些加速破译德国密码的技术，包括改进波兰战前研制的机器Bombe，一种可以找到恩尼格玛密码机设置的机电机器。 图灵在破译截获的编码信息方面发挥了关键作用，使盟军能够在包括大西洋战役在内的许多重要交战中击败轴心国海军，并因此帮助赢得了战争。\n图灵对于人工智能的发展有诸多贡献，例如图灵曾写过一篇名为《计算机器和智能》的论文，提问“机器会思考吗？”（Can Machines Think?），作为一种用于判定机器是否具有智能的测试方法，即图灵测试。至今，每年都有试验的比赛。此外，图灵提出的著名的图灵机模型为现代计算机的逻辑工作方式奠定了基础。\n图灵是男同性恋者，并因为其性倾向而遭到当时的英国政府迫害，职业生涯尽毁。他亦患有花粉过敏症。\n图灵还是一位长跑运动员。他的马拉松最好成绩是2小时46分03秒（手动计时），比1948年奥林匹克运动会金牌成绩慢11分钟。1948年的一次越野赛跑中，他跑赢了同年奥运会银牌得主汤姆·理查兹。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:35:12",
+    "word_count": 590,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/AlanTuring-Bletchley.jpg",
+        "local_path": "data/images/wiki_016_01.jpg",
+        "caption": "AlanTuring-Bletchley"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Alan_Turing_Building_1.jpg/960px-Alan_Turing_Building_1.jpg",
+        "local_path": "data/images/wiki_016_02.jpg",
+        "caption": "Alan Turing Building 1"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Alan_Turing_Memorial_Closer.jpg/960px-Alan_Turing_Memorial_Closer.jpg",
+        "local_path": "data/images/wiki_016_03.jpg",
+        "caption": "Alan Turing Memorial Closer"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg",
+        "local_path": "data/images/wiki_016_04.jpg",
+        "caption": "Alan turing header"
+      }
+    ],
+    "image_count": 4
+  },
+  {
+    "title": "艾伦·图灵",
+    "url": "https://zh.wikipedia.org/wiki/%E8%89%BE%E4%BC%A6%C2%B7%E5%9B%BE%E7%81%B5",
+    "content": "艾伦·麦席森·图灵，OBE，FRS（英语：Alan Mathison Turing，又译阿兰·图灵，Turing也常翻译成涂林或者杜林，1912年6月23日—1954年6月7日），英国计算机科学家、数学家、逻辑学家、密码分析学家和理论生物学家，他被誉为计算机科学与人工智能之父。\n二次世界大战期间，“Hut 8”小组，负责德国海军密码分析。 期间他设计了一些加速破译德国密码的技术，包括改进波兰战前研制的机器Bombe，一种可以找到恩尼格玛密码机设置的机电机器。 图灵在破译截获的编码信息方面发挥了关键作用，使盟军能够在包括大西洋战役在内的许多重要交战中击败轴心国海军，并因此帮助赢得了战争。\n图灵对于人工智能的发展有诸多贡献，例如图灵曾写过一篇名为《计算机器和智能》的论文，提问“机器会思考吗？”（Can Machines Think?），作为一种用于判定机器是否具有智能的测试方法，即图灵测试。至今，每年都有试验的比赛。此外，图灵提出的著名的图灵机模型为现代计算机的逻辑工作方式奠定了基础。\n图灵是男同性恋者，并因为其性倾向而遭到当时的英国政府迫害，职业生涯尽毁。他亦患有花粉过敏症。\n图灵还是一位长跑运动员。他的马拉松最好成绩是2小时46分03秒（手动计时），比1948年奥林匹克运动会金牌成绩慢11分钟。1948年的一次越野赛跑中，他跑赢了同年奥运会银牌得主汤姆·理查兹。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:35:17",
+    "word_count": 590,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/AlanTuring-Bletchley.jpg",
+        "local_path": "data/images/wiki_017_01.jpg",
+        "caption": "AlanTuring-Bletchley"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Alan_Turing_Building_1.jpg/960px-Alan_Turing_Building_1.jpg",
+        "local_path": "data/images/wiki_017_02.jpg",
+        "caption": "Alan Turing Building 1"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Alan_Turing_Memorial_Closer.jpg/960px-Alan_Turing_Memorial_Closer.jpg",
+        "local_path": "data/images/wiki_017_03.jpg",
+        "caption": "Alan Turing Memorial Closer"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg",
+        "local_path": "data/images/wiki_017_04.jpg",
+        "caption": "Alan turing header"
+      }
+    ],
+    "image_count": 4
+  },
+  {
+    "title": "人工神经网络",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E5%B7%A5%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C",
+    "content": "人工神经网络（英语：artificial neural network，ANNs）又称类神经网络，简称神经网络（neural network，NNs），在机器学习和认知科学领域，是一种模仿生物神经网络（动物的中枢神经系统，特别是大脑）的结构和功能的数学模型或计算模型，用于对函数进行估计或近似。神经网络由大量的人工神经元联结进行计算。大多数情况下人工神经网络能在外界信息的基础上改变内部结构，是一种自适应系统，通俗地讲就是具备学习功能。现代神经网络是一种非线性统计性数据建模(概率模型)工具，神经网络通常是通过一个基于数学统计学类型的学习方法得以优化，所以也是数学统计学方法的一种实际应用，通过统计学的标准数学方法我们能够得到大量的可以用函数来表达的局部结构空间，另一方面在人工智能学的人工感知领域，我们通过数学统计学的应用可以来做人工感知方面的决定问题（也就是说通过统计学的方法，人工神经网络能够类似人一样具有简单的决定能力和简单的判断能力），这种方法比起正式的逻辑学推理演算更具有优势。\n和其他机器学习方法一样，神经网络已经被用于解决各种各样的问题，例如机器视觉和语音识别。这些问题都是很难被传统基于规则的编程所解决的。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:35:22",
+    "word_count": 512,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ncell.png",
+        "local_path": "data/images/wiki_018_01.png",
+        "caption": "Ncell"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/SingleLayerNeuralNetwork_english.png",
+        "local_path": "data/images/wiki_018_02.png",
+        "caption": "SingleLayerNeuralNetwork english"
+      }
+    ],
+    "image_count": 2
+  },
+  {
+    "title": "卷积神经网络",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%B7%E7%A7%AF%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C",
+    "content": "卷积神经网络（英语：convolutional neural network，缩写：CNN）是一种前馈神经网络，它的人工神经元可以响应一部分覆盖范围内的周围单元，对于大型图像处理有出色表现。\n卷积神经网络由一个或多个卷积层和顶端的全连通层（对应经典的神经网络）组成，同时也包括关联权重和池化层（pooling layer）。这一结构使得卷积神经网络能够利用输入数据的二维结构。与其他深度学习结构相比，卷积神经网络在图像和语音识别方面能够给出更好的结果。这一模型也可以使用反向传播算法进行训练。相比较其他深度、前馈神经网络，卷积神经网络需要考量的参数更少，使之成为一种颇具吸引力的深度学习结构。\n卷积神经网络的灵感来自于动物视觉皮层组织的神经连接方式。单个神经元只对有限区域内的刺激作出反应，不同神经元的感知区域相互重叠从而覆盖整个视野。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:35:26",
+    "word_count": 368,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Max_pooling.png",
+        "local_path": "data/images/wiki_019_01.png",
+        "caption": "Max pooling"
+      }
+    ],
+    "image_count": 1
+  },
+  {
+    "title": "北京市",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82",
+    "content": "北京市，简称“京”，旧称“北平”，中华人民共和国的首都及直辖市，是中国的政治、文化、科技、教育、军事和国际交往中心。北京是一座全球城市，是世界人口第三多的城市和人口最多的首都。北京位于华北平原的北部边缘，背靠燕山，毗邻天津市、河北省，为京津冀城市群的重要组成部分。\n北京是拥有三千余年建城历史、八百六十余年建都史的历史文化名城。辽、金、元、明、清五个朝代在此定都。北京荟萃了自元明清以来的中华文化，拥有众多历史名胜古迹和人文景观，包括不可移动文物3840处，全国重点文物保护单位135处，8项世界遗产，是世界上拥有文化遗产项目数最多的城市。北京的著名古迹有紫禁城、天坛、颐和园、圆明园、北海公园等；胡同和四合院作为北京老城的典型民居形式，已经是北京历史重要的文化符号。北京是中国重要的旅游城市，被《米其林指南》评为“三星级旅游推荐”（最高级别）目的地。\n北京在中国大陆的政治、经贸、文化、教育和科技领域拥有显著影响力，为中国绝大多数国有企业总部所在地，并且拥有全球最多的财富世界500强企业总部，北京商务中心区聚集了大量国际性金融商务办公设施及摩天大楼，中关村地区则集中了中国大陆重要的高新技术产业。北京是中国大陆铁路运输和公路交通运输的枢纽城市，拥有北京首都国际机场和北京大兴国际机场两座机场飞行区等级最高级别(4F级)的枢纽机场，北京地铁则是世界上运营里程第二、客运量最多的城市轨道交通系统。北京是中国大陆拥有最多高等院校的城市，校址位于北京的北京大学和清华大学被视为中国顶尖大学的代表。北京在全球政治、经济等社会活动中处于重要地位并具有主导辐射带动能力，在GaWC全球城市排行中排名第6位，与中国大陆的其他城市相比，仅次于香港和上海。北京被世界城市研究机构GaWC评为世界一线城市，联合国报告指出北京人类发展指数居中国城市第二位。北京也是世界上唯一的“双奥之城”，即既主办过夏季奥运会，也主办过冬季奥运会的城市。\n《北京城市总体规划（2016年—2035年）》将北京市定位为“全国政治中心、文化中心、国际交往中心、科技创新中心”，并计划加强这“四个中心”功能建设。首都北京在高速发展的过程中，出现了一系列“城市病”，同时考虑到中国经济存在发展不充分不平衡的问题，创新性地成为中国第一个推行减量发展的城市。北京开始疏解中心城区的非首都功能，将不符合“四个中心”的单位迁出中心城区，支持河北雄安新区规划建设，高水平规划建设北京城市副中心。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:35:42",
+    "word_count": 1020,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/01_111_and_01_031_at_Yangzha_Middle_School_%2820211027075355%29.jpg/960px-01_111_and_01_031_at_Yangzha_Middle_School_%2820211027075355%29.jpg",
+        "local_path": "data/images/wiki_020_01.jpg",
+        "caption": "01 111 and 01 031 at Yangzha Middle School (20211027075355)"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/2008_Summer_Olympics_opening_ceremony_-_Fireworks.jpg/960px-2008_Summer_Olympics_opening_ceremony_-_Fireworks.jpg",
+        "local_path": "data/images/wiki_020_02.jpg",
+        "caption": "2008 Summer Olympics opening ceremony - Fireworks"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Andy_Roddick_vs._Lukasz_Kubot_%283995290326%29.jpg/960px-Andy_Roddick_vs._Lukasz_Kubot_%283995290326%29.jpg",
+        "local_path": "data/images/wiki_020_03.jpg",
+        "caption": "Andy Roddick vs. Lukasz Kubot (3995290326)"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Beijing_%2840298461021%29.jpg/960px-Beijing_%2840298461021%29.jpg",
+        "local_path": "data/images/wiki_020_04.jpg",
+        "caption": "Beijing (40298461021)"
+      }
+    ],
+    "image_count": 4
+  },
+  {
+    "title": "上海市",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%B8%82",
+    "content": "上海市，简称沪，别称申，是中华人民共和国直辖市，因吴淞江下游原有支流上海浦得名。“沪”，源于晋朝时期当地捕鱼工具“扈”，江流入海处称“渎”，吴淞江下游一带遂称“扈渎”，后改为“沪”。又因属春秋战国时期楚国春申君黄歇的封邑，别名“申”。中国的经济、金融、贸易、航运、商业、上游制造和对外开放中心，上海也是一座港口城市，是中国人口第二多的城市，是中国最发达的城市之一，也是一座全球城市。上海位于中国东部海岸线的中心，长江三角洲最东部，东临东海，南濒杭州湾，西接江苏、浙江两省，北端的崇明岛处于长江入海口中，与周围的江苏、浙江、安徽三省多个城市共同构成了长江三角洲城市群。\n最早在新石器时代，上海地区已经有先民聚居。春秋时代，上海属吴国，战国时代则属楚国。晋代，上海的人口聚集起来，初步发展为区域性渔港、盐产地和商贸集镇。唐代到元代，上海所属地区归华亭县、松江府管辖。1292年上海县始建县。明清两朝时的上海有棉纺织业。1843年，《南京条约》签订，正式开埠，上海作为指定的五大通商口岸之一，设立租界。此时的上海还是苏松太道的驻地。上海开埠后不少江苏、浙江、广东、安徽、山东等省份及外国移民前往上海，上海开始吸收江南地区附近传统的吴越文化与各地移民带入的多样文化，融合开埠后的西方近现代文化，逐渐形成了上海当地的海派文化。\n自20世纪以来，上海已成为中国最重要的经济中心及亚洲最大的城市之一，常被称为中国的纽约。中华人民共和国成立后，当中央政府实施计划经济，主要发展内陆时，上海曾大量支援中国大陆其他地区的发展。1990年，浦东开发开放，上海经济迅猛发展；2005年设立国家综合配套改革试验区，2013年批准成立上海自贸区。上海入选GaWC的Alpha+世界级城市，2020年全球排名位列第5名。上海港是世界规模最大的集装箱港口，上海地铁是世界上运营里程最长的城市轨道交通系统。上海证券交易所作为中国大陆三所证券交易所之一，市值排名世界第三位。2025年上海GDP达5.67万亿元人民币，全球排名位居世界第十，前三名为东京、纽约和洛杉矶。\n上海拥有豫园、上海城隍庙、南京路、外滩、陆家嘴摩天大楼天际线等景点。上海被《米其林旅游指南》评为最高级的“三星级旅游推荐”目的地。上海是国家历史文化名城，文化底蕴深厚，境内有3435处不可移动文物。自1989年以来，上海先后五次公布优秀历史建筑名单，共计1058处。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:36:22",
+    "word_count": 1000,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/1932_Hochi_Map_of_Shanghai%2C_China_-_Geographicus_-_Shanghai-hochi-1932.jpg/960px-1932_Hochi_Map_of_Shanghai%2C_China_-_Geographicus_-_Shanghai-hochi-1932.jpg",
+        "local_path": "data/images/wiki_021_01.jpg",
+        "caption": "1932 Hochi Map of Shanghai, China - Geographicus - Shanghai-hochi-1932"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/1967-04_1967%E5%B9%B4%E4%B8%8A%E6%B5%B7.jpg/960px-1967-04_1967%E5%B9%B4%E4%B8%8A%E6%B5%B7.jpg",
+        "local_path": "data/images/wiki_021_02.jpg",
+        "caption": "1967-04 1967年上海"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/1_zhujiajiao_ancient_water_town_2023.jpg/960px-1_zhujiajiao_ancient_water_town_2023.jpg",
+        "local_path": "data/images/wiki_021_03.jpg",
+        "caption": "1 zhujiajiao ancient water town 2023"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/20090427_5361_Shanghai_Oriental_Pearl_Tower.jpg/960px-20090427_5361_Shanghai_Oriental_Pearl_Tower.jpg",
+        "local_path": "data/images/wiki_021_04.jpg",
+        "caption": "20090427 5361 Shanghai Oriental Pearl Tower"
+      }
+    ],
+    "image_count": 4
+  },
+  {
+    "title": "清华大学",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6",
+    "content": "清华大学（英语：Tsinghua University，缩写：THU），简称清华，是一所位于北京市海淀区的公立综合研究型大学。始建于1911年，因北京西北郊清华园而得名，为常年位居全球前二十之列的亚洲顶级学府。初为清政府利用美国退还的部分庚子赔款所建“游美学务处”及附设“游美肄业馆”，1925年始设大学部。抗日战争爆发后，清华大学与北京大学、南开大学南迁长沙，组建国立长沙临时大学。1938年国立长沙临时大学内迁昆明，易名国立西南联合大学。1946年清华大学部分迁回北京清华园复校，拥有文、法、理、工、农等5个学院。1949年中华人民共和国成立后，国立清华大学归属中央人民政府教育部，更名“清华大学”。前往台湾的师资另于1956年在新竹市复校，仍称国立清华大学。\n1952年，高校院系调整，清华大学文、法、理、农、航天等院系外迁，吸纳外校工科，转为多科性工业大学，在土木、水利、计算机、核能等领域贡献卓越，被誉为“工程师的摇篮”。1978年后，逐步恢复理科、人文社科、经济管理类学科。1999年，原中央工艺美术学院并入，成立美术学院。2001年起在深圳市南山区深圳大学城拥有国际校区。2006年，与北京协和医学院合作办学，培养临床医学专业学生。2012年，原中国人民银行研究生部并入，成立五道口金融学院。2013年，黑石集团捐助成立清华大学苏世民书院及奖学金，与著名的牛津大学罗德奖学金及剑桥大学盖兹奖学金在捐助规模及名声上皆相当。\n清华大学现属于“QS世界百强大学”、“泰晤士高等教育世界百强大学”、“美国新闻与世界报道世界百强大学”及“软科世界百强大学”，是“双一流A类”和原“985工程”、原“211工程”重点建设大学。在2025年《QS世界大学排名》和《泰晤士高等教育世界大学排名》中，清华大学分列世界第20名、第12名。截至2024年12月，清华大学拥有美术馆、博物馆、图书馆、32个学院、54个系、12个书院。清华大学还拥有433个科研机构、数家校办产业以及一座科技园区等。\n对中国大陆高中毕业生来说，清华是竞争最激烈的两所学校之一，与北京大学并称清北，每年只有中国各省市高考成绩最优秀的高中毕业生才有机会被清华录取。清华大学的本科生毕业后相当一部分到美国的院校攻读博士学位，在2006年，清华是获得美国院校博士学位最多的本科生生源院校。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:36:38",
+    "word_count": 976,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/2018%E5%B9%B4%E6%B8%85%E8%8F%AF%E8%80%81%E9%A4%A8%E6%AD%A3%E9%96%80.jpg/960px-2018%E5%B9%B4%E6%B8%85%E8%8F%AF%E8%80%81%E9%A4%A8%E6%AD%A3%E9%96%80.jpg",
+        "local_path": "data/images/wiki_022_01.jpg",
+        "caption": "2018年清華老館正門"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Andrew_Yao_P1130016.jpg/960px-Andrew_Yao_P1130016.jpg",
+        "local_path": "data/images/wiki_022_02.jpg",
+        "caption": "Andrew Yao P1130016"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bond_for_Boxer_Rebellion_Indemnity.jpg",
+        "local_path": "data/images/wiki_022_03.jpg",
+        "caption": "Bond for Boxer Rebellion Indemnity"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/CNYang.jpg",
+        "local_path": "data/images/wiki_022_04.jpg",
+        "caption": "CNYang"
+      }
+    ],
+    "image_count": 4
+  },
+  {
+    "title": "北京大学",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6",
+    "content": "北京大学（英语：Peking University，缩写：PKU），简称北大，是一所位于中华人民共和国北京市海淀区燕园街道的公立大学。北京大学创建于1898年，初名京师大学堂，成立之初为中国最高学府，同时也是国家最高教育行政机关，行使教育部职能，统管全国教育。中华民国建立后，校名改为北京大学校，后又改名为国立北京大学。1916年—1927年，蔡元培任北京大学校长时期，“循思想自由原则、取兼容并包之义”，推行改革，把北大办成以文、理两科为重点的综合性大学，使北京大学成为新文化运动和五四运动的策源地。1937年中华民国政府在平津作战失守北平后，北大与清华、南开迁昆明组建新的国立西南联合大学，留守北京的学者于1939-1945年在北京成立沦陷区北京大学招收留守北京的贫寒学生，1946年北京大学由昆明回迁北平，接收了沦陷区北大学生。1952年院系调整后，北京大学聚集了原北大、清华、燕大三校的自然科学、人文学者，奠定了北大文理学科在中国高校中长期领先的地位。同时因为此次调整，北京大学也失去了其绝大部分工科的教授与资源。2000年，北京医科大学并入北京大学，成为北京大学医学部。\n北京大学与清华大学并称为中华人民共和国最顶尖的两所高校，现时属于“QS世界百强大学”、“泰晤士高等教育世界百强大学”、“美国新闻与世界报道世界百强大学”及“软科世界百强大学”，是“双一流A类”和原“985工程”、原“211工程”重点建设大学。如今，北京大学是一所兼具自然科学、人文学科、社会科学、医学以及新型工科的综合性大学，也是大中华地区和亚太地区综合实力最强的高等教育机构之一。北京大学现有六个校区。北京大学校址原本在沙滩红楼、公主府等地，1952年院系调整后迁入位于北京西北郊的原燕京大学校园（燕园）。",
+    "publish_time": "",
+    "source": "维基百科",
+    "site": "zh.wikipedia.org",
+    "crawl_time": "2026-05-23 10:36:48",
+    "word_count": 745,
+    "images": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/10_Peking_University.jpg/960px-10_Peking_University.jpg",
+        "local_path": "data/images/wiki_023_01.jpg",
+        "caption": "10 Peking University"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/50th_Anniversary%2C_Peking_University.gif",
+        "local_path": "data/images/wiki_023_02.gif",
+        "caption": "50th Anniversary, Peking University"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Beijing_students_protesting_the_Treaty_of_Versailles_%28May_4%2C_1919%29.jpg",
+        "local_path": "data/images/wiki_023_03.jpg",
+        "caption": "Beijing students protesting the Treaty of Versailles (May 4, 1919)"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Cai_Yuanpei.jpg",
+        "local_path": "data/images/wiki_023_04.jpg",
+        "caption": "Cai Yuanpei"
+      }
+    ],
+    "image_count": 4
+  }
+]

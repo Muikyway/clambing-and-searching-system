@@ -1,0 +1,169 @@
+{
+  "query": "learning",
+  "model_type": "vsm",
+  "timestamp": "2026-05-18T11:05:00.876104",
+  "total_results": 20,
+  "relevant_count": 15,
+  "records": [
+    {
+      "rank": 1,
+      "doc_id": 168,
+      "title": "Meta Learning to Rank for Sparsely Supervised Queries",
+      "url": "http://arxiv.org/abs/2409.19548v1",
+      "score": 0.2058,
+      "relevant": true
+    },
+    {
+      "rank": 2,
+      "doc_id": 167,
+      "title": "Zeroshot Listwise Learning to Rank Algorithm for Recommendation",
+      "url": "http://arxiv.org/abs/2409.13703v1",
+      "score": 0.2022,
+      "relevant": false
+    },
+    {
+      "rank": 3,
+      "doc_id": 169,
+      "title": "Listwise Learning to Rank with Deep Q-Networks",
+      "url": "http://arxiv.org/abs/2002.07651v1",
+      "score": 0.1944,
+      "relevant": false
+    },
+    {
+      "rank": 4,
+      "doc_id": 160,
+      "title": "Unbiased Learning to Rank: Online or Offline?",
+      "url": "http://arxiv.org/abs/2004.13574v3",
+      "score": 0.194,
+      "relevant": true
+    },
+    {
+      "rank": 5,
+      "doc_id": 176,
+      "title": "Unbiased Learning to Rank with Unbiased Propensity Estimation",
+      "url": "http://arxiv.org/abs/1804.05938v2",
+      "score": 0.1857,
+      "relevant": true
+    },
+    {
+      "rank": 6,
+      "doc_id": 99,
+      "title": "Advancing continual lifelong learning in neural information retrieval: definition, dataset, framework, and empirical evaluation",
+      "url": "http://arxiv.org/abs/2308.08378v2",
+      "score": 0.1746,
+      "relevant": true
+    },
+    {
+      "rank": 7,
+      "doc_id": 165,
+      "title": "Modeling Document Interactions for Learning to Rank with Regularized Self-Attention",
+      "url": "http://arxiv.org/abs/2005.03932v1",
+      "score": 0.1456,
+      "relevant": true
+    },
+    {
+      "rank": 8,
+      "doc_id": 158,
+      "title": "PairRank: Online Pairwise Learning to Rank by Divide-and-Conquer",
+      "url": "http://arxiv.org/abs/2103.00368v3",
+      "score": 0.1439,
+      "relevant": true
+    },
+    {
+      "rank": 9,
+      "doc_id": 156,
+      "title": "Effective and secure federated online learning to rank",
+      "url": "http://arxiv.org/abs/2412.19069v1",
+      "score": 0.1397,
+      "relevant": true
+    },
+    {
+      "rank": 10,
+      "doc_id": 199,
+      "title": "DeepMTL2R: A Library for Deep Multi-task Learning to Rank",
+      "url": "http://arxiv.org/abs/2602.14519v1",
+      "score": 0.1354,
+      "relevant": true
+    },
+    {
+      "rank": 11,
+      "doc_id": 191,
+      "title": "Valid Explanations for Learning to Rank Models",
+      "url": "http://arxiv.org/abs/2004.13972v3",
+      "score": 0.1334,
+      "relevant": true
+    },
+    {
+      "rank": 12,
+      "doc_id": 162,
+      "title": "Accelerated Convergence for Counterfactual Learning to Rank",
+      "url": "http://arxiv.org/abs/2005.10615v1",
+      "score": 0.1326,
+      "relevant": false
+    },
+    {
+      "rank": 13,
+      "doc_id": 178,
+      "title": "An Alternative Cross Entropy Loss for Learning-to-Rank",
+      "url": "http://arxiv.org/abs/1911.09798v5",
+      "score": 0.1308,
+      "relevant": false
+    },
+    {
+      "rank": 14,
+      "doc_id": 166,
+      "title": "ULTRA: An Unbiased Learning To Rank Algorithm Toolbox",
+      "url": "http://arxiv.org/abs/2108.05073v1",
+      "score": 0.127,
+      "relevant": false
+    },
+    {
+      "rank": 15,
+      "doc_id": 188,
+      "title": "Online Diverse Learning to Rank from Partial-Click Feedback",
+      "url": "http://arxiv.org/abs/1811.00911v2",
+      "score": 0.1227,
+      "relevant": true
+    },
+    {
+      "rank": 16,
+      "doc_id": 189,
+      "title": "THUIR at WSDM Cup 2023 Task 1: Unbiased Learning to Rank",
+      "url": "http://arxiv.org/abs/2304.12650v1",
+      "score": 0.12,
+      "relevant": true
+    },
+    {
+      "rank": 17,
+      "doc_id": 172,
+      "title": "Analysis of Multivariate Scoring Functions for Automatic Unbiased Learning to Rank",
+      "url": "http://arxiv.org/abs/2008.09061v1",
+      "score": 0.1166,
+      "relevant": true
+    },
+    {
+      "rank": 18,
+      "doc_id": 192,
+      "title": "Observation-Free Attacks on Online Learning to Rank",
+      "url": "http://arxiv.org/abs/2509.22855v4",
+      "score": 0.1149,
+      "relevant": true
+    },
+    {
+      "rank": 19,
+      "doc_id": 185,
+      "title": "Deep Neural Network for Learning to Rank Query-Text Pairs",
+      "url": "http://arxiv.org/abs/1802.08988v1",
+      "score": 0.1127,
+      "relevant": true
+    },
+    {
+      "rank": 20,
+      "doc_id": 16,
+      "title": "Towards Theoretical Understanding of Weak Supervision for Information Retrieval",
+      "url": "http://arxiv.org/abs/1806.04815v1",
+      "score": 0.1056,
+      "relevant": true
+    }
+  ]
+}

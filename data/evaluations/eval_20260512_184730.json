@@ -1,0 +1,49 @@
+{
+  "query": "信息检索",
+  "model_type": "vsm",
+  "timestamp": "2026-05-12T18:47:30.904693",
+  "total_results": 5,
+  "relevant_count": 3,
+  "records": [
+    {
+      "rank": 1,
+      "doc_id": 0,
+      "title": "信息检索基础",
+      "url": "http://a.com/1",
+      "score": 0.95,
+      "relevant": true
+    },
+    {
+      "rank": 2,
+      "doc_id": 1,
+      "title": "深度学习简介",
+      "url": "http://a.com/2",
+      "score": 0.82,
+      "relevant": false
+    },
+    {
+      "rank": 3,
+      "doc_id": 2,
+      "title": "倒排索引详解",
+      "url": "http://a.com/3",
+      "score": 0.71,
+      "relevant": true
+    },
+    {
+      "rank": 4,
+      "doc_id": 3,
+      "title": "机器学习应用",
+      "url": "http://a.com/4",
+      "score": 0.55,
+      "relevant": true
+    },
+    {
+      "rank": 5,
+      "doc_id": 4,
+      "title": "数据库原理",
+      "url": "http://a.com/5",
+      "score": 0.3,
+      "relevant": false
+    }
+  ]
+}

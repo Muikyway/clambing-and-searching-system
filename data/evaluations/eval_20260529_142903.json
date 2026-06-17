@@ -1,0 +1,89 @@
+{
+  "query": "中国",
+  "model_type": "vsm",
+  "timestamp": "2026-05-29T14:29:03.200416",
+  "total_results": 10,
+  "relevant_count": 5,
+  "records": [
+    {
+      "rank": 1,
+      "doc_id": 269,
+      "title": "习近平在联合国大会纪念北京世界妇女大会25周年高级别会议上发表重要讲话",
+      "url": "http://politics.people.com.cn/GB/8198/433839/index.html",
+      "score": 0.2389,
+      "relevant": true
+    },
+    {
+      "rank": 2,
+      "doc_id": 266,
+      "title": "《中国之治》栏目--时政-",
+      "url": "http://politics.people.com.cn/GB/431485/index.html",
+      "score": 0.2027,
+      "relevant": true
+    },
+    {
+      "rank": 3,
+      "doc_id": 265,
+      "title": "学习有方--时政-",
+      "url": "http://politics.people.com.cn/GB/432731/index.html",
+      "score": 0.2027,
+      "relevant": false
+    },
+    {
+      "rank": 4,
+      "doc_id": 264,
+      "title": "时事解读--时政-",
+      "url": "http://politics.people.com.cn/GB/389979/index.html",
+      "score": 0.2027,
+      "relevant": false
+    },
+    {
+      "rank": 5,
+      "doc_id": 277,
+      "title": "人民网法律顾问团队",
+      "url": "http://www.people.com.cn/n1/2019/0308/c420117-30965009.html",
+      "score": 0.1311,
+      "relevant": false
+    },
+    {
+      "rank": 6,
+      "doc_id": 272,
+      "title": "两会“十问” 读懂总书记牵挂--时政-",
+      "url": "http://politics.people.com.cn/GB/8198/432837/index.html",
+      "score": 0.0992,
+      "relevant": true
+    },
+    {
+      "rank": 7,
+      "doc_id": 270,
+      "title": "习近平总书记牵挂的全面小康“硬任务”系列报道--时政-",
+      "url": "http://politics.people.com.cn/GB/8198/433336/index.html",
+      "score": 0.0672,
+      "relevant": true
+    },
+    {
+      "rank": 8,
+      "doc_id": 276,
+      "title": "网站声明",
+      "url": "http://www.people.com.cn/n/2013/1227/c373005-23961344.html",
+      "score": 0.0606,
+      "relevant": false
+    },
+    {
+      "rank": 9,
+      "doc_id": 268,
+      "title": "凝心聚力 习近平总书记领导“十四五”规划编制--时政-",
+      "url": "http://politics.people.com.cn/GB/8198/433858/index.html",
+      "score": 0.0384,
+      "relevant": true
+    },
+    {
+      "rank": 10,
+      "doc_id": 278,
+      "title": "人民网隐私政策",
+      "url": "http://sso.people.com.cn/resource/html/userInforPro.html",
+      "score": 0.0064,
+      "relevant": false
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "query": "人民",
+  "model_type": "bm25",
+  "timestamp": "2026-06-02T17:57:18.741114",
+  "total_results": 7,
+  "relevant_count": 7,
+  "records": [
+    {
+      "rank": 1,
+      "doc_id": 264,
+      "title": "时事解读--时政-",
+      "url": "http://politics.people.com.cn/GB/389979/index.html",
+      "score": 6.6989,
+      "relevant": true
+    },
+    {
+      "rank": 2,
+      "doc_id": 265,
+      "title": "学习有方--时政-",
+      "url": "http://politics.people.com.cn/GB/432731/index.html",
+      "score": 6.6989,
+      "relevant": true
+    },
+    {
+      "rank": 3,
+      "doc_id": 266,
+      "title": "《中国之治》栏目--时政-",
+      "url": "http://politics.people.com.cn/GB/431485/index.html",
+      "score": 6.6989,
+      "relevant": true
+    },
+    {
+      "rank": 4,
+      "doc_id": 276,
+      "title": "网站声明",
+      "url": "http://www.people.com.cn/n/2013/1227/c373005-23961344.html",
+      "score": 6.6119,
+      "relevant": true
+    },
+    {
+      "rank": 5,
+      "doc_id": 268,
+      "title": "凝心聚力 习近平总书记领导“十四五”规划编制--时政-",
+      "url": "http://politics.people.com.cn/GB/8198/433858/index.html",
+      "score": 5.4466,
+      "relevant": true
+    },
+    {
+      "rank": 6,
+      "doc_id": 272,
+      "title": "两会“十问” 读懂总书记牵挂--时政-",
+      "url": "http://politics.people.com.cn/GB/8198/432837/index.html",
+      "score": 4.9182,
+      "relevant": true
+    },
+    {
+      "rank": 7,
+      "doc_id": 270,
+      "title": "习近平总书记牵挂的全面小康“硬任务”系列报道--时政-",
+      "url": "http://politics.people.com.cn/GB/8198/433336/index.html",
+      "score": 4.7091,
+      "relevant": true
+    }
+  ]
+}

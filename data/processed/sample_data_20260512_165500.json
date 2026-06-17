@@ -1,0 +1,74 @@
+[
+  {
+    "title": "信息检索系统设计与实现",
+    "content": "信息检索是计算机科学中的重要领域，涉及文档的搜索、排序和相关性评估。现代搜索引擎使用复杂的算法来处理海量数据。本文介绍了基于向量空间模型（VSM）和BM25算法的信息检索系统设计与实现。系统包括文档预处理、索引构建、查询处理和结果排序等核心模块。",
+    "author": "张三",
+    "source": "计算机科学期刊",
+    "url": "https://example.com/ir-system",
+    "publish_time": "2026-05-01",
+    "word_count": 156
+  },
+  {
+    "title": "BM25算法在搜索引擎中的应用",
+    "content": "BM25是一种基于概率模型的排序算法，广泛应用于现代搜索引擎中。该算法考虑了词频、文档长度和逆文档频率等因素，能够有效地评估文档与查询的相关性。本文详细分析了BM25算法的数学原理和实际应用效果。",
+    "author": "李四",
+    "source": "算法研究",
+    "url": "https://example.com/bm25-algorithm",
+    "publish_time": "2026-05-02",
+    "word_count": 128
+  },
+  {
+    "title": "中文分词技术在信息检索中的作用",
+    "content": "中文分词是中文信息检索的关键技术之一。由于中文文本没有明显的词边界，准确的分词对检索效果有重要影响。本文比较了多种中文分词算法，包括基于词典的方法、统计方法和深度学习方法，并分析了它们在信息检索任务中的表现。",
+    "author": "王五",
+    "source": "自然语言处理",
+    "url": "https://example.com/chinese-segmentation",
+    "publish_time": "2026-05-03",
+    "word_count": 142
+  },
+  {
+    "title": "倒排索引的构建与优化",
+    "content": "倒排索引是信息检索系统的核心数据结构，它将文档中的每个词映射到包含该词的文档列表。本文介绍了倒排索引的构建过程，包括词项提取、词典构建、 postings list生成等步骤，并讨论了索引压缩和查询优化技术。",
+    "author": "赵六",
+    "source": "数据库技术",
+    "url": "https://example.com/inverted-index",
+    "publish_time": "2026-05-04",
+    "word_count": 135
+  },
+  {
+    "title": "TF-IDF算法原理与应用",
+    "content": "TF-IDF（词频-逆文档频率）是信息检索中最常用的特征权重计算方法。TF衡量词在文档中的重要性，IDF衡量词在整个语料库中的区分能力。本文详细解释了TF-IDF的数学公式，并展示了如何将其应用于文档分类和相似度计算。",
+    "author": "钱七",
+    "source": "机器学习",
+    "url": "https://example.com/tf-idf",
+    "publish_time": "2026-05-05",
+    "word_count": 120
+  },
+  {
+    "title": "向量空间模型在文本检索中的应用",
+    "content": "向量空间模型（VSM）将文档和查询表示为向量，通过计算向量间的余弦相似度来评估相关性。该模型简单直观，易于实现，是许多信息检索系统的基础。本文介绍了VSM的数学基础、实现细节和性能优化方法。",
+    "author": "孙八",
+    "source": "信息检索",
+    "url": "https://example.com/vsm-model",
+    "publish_time": "2026-05-06",
+    "word_count": 133
+  },
+  {
+    "title": "搜索引擎中的查询扩展技术",
+    "content": "查询扩展是提高信息检索效果的重要技术，通过添加相关词项来改善原始查询。本文介绍了基于同义词词典、相关反馈和伪相关反馈的查询扩展方法，并分析了不同方法在检索精度和召回率上的表现。",
+    "author": "周九",
+    "source": "搜索技术",
+    "url": "https://example.com/query-expansion",
+    "publish_time": "2026-05-07",
+    "word_count": 127
+  },
+  {
+    "title": "基于深度学习的文档排序方法",
+    "content": "近年来，深度学习技术在信息检索领域得到广泛应用。本文介绍了基于神经网络的文档排序方法，包括DSSM、CDSSM和BERT等模型。这些方法能够自动学习文档和查询的语义表示，显著提高了检索效果。",
+    "author": "吴十",
+    "source": "深度学习",
+    "url": "https://example.com/deep-ranking",
+    "publish_time": "2026-05-08",
+    "word_count": 118
+  }
+]
